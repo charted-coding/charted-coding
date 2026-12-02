@@ -271,7 +271,7 @@ function SetSail() {
     <section className={styles.sail} aria-labelledby="sail-title">
       <div className={styles.sailContent}>
         <h2 id="sail-title" className={styles.sailTitle}>
-          Set sail.
+          Set sail
         </h2>
         <p className={styles.sectionLead}>
           Start with what Charted Coding is, then pick the practices your crew
