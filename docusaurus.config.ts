@@ -14,9 +14,9 @@ const config: Config = {
     v4: true,
   },
 
-  // GitHub Pages project site: https://charted-coding.github.io/charted-coding/
-  url: 'https://charted-coding.github.io',
-  baseUrl: '/charted-coding/',
+  // Served by GitHub Pages under a custom domain (see static/CNAME).
+  url: 'https://chartedcoding.dev',
+  baseUrl: '/',
 
   organizationName: 'charted-coding',
   projectName: 'charted-coding',
