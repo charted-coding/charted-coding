@@ -64,6 +64,11 @@ const config: Config = {
         {to: '/docs/why', label: 'Why', position: 'left'},
         {to: '/docs/principles', label: 'Principles', position: 'left'},
         {to: '/docs/practices', label: 'Practices', position: 'left'},
+        {
+          href: 'https://github.com/charted-coding/charted-coding',
+          label: 'GitHub',
+          position: 'right',
+        },
       ],
     },
     footer: {
