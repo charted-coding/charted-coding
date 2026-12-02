@@ -68,17 +68,6 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
-      links: [
-        {
-          title: 'Methodology',
-          items: [
-            {label: 'What is Charted Coding', to: '/docs/intro'},
-            {label: 'Why Charted Coding', to: '/docs/why'},
-            {label: 'Principles', to: '/docs/principles'},
-            {label: 'Practices', to: '/docs/practices'},
-          ],
-        },
-      ],
       copyright: `Charted Coding · Younes Jaaidi · ${new Date().getFullYear()}`,
     },
     prism: {
