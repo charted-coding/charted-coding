@@ -14,12 +14,13 @@ const config: Config = {
     v4: true,
   },
 
-  // TODO: set the production url once the domain is decided.
-  url: 'https://charted-coding.example.com',
-  baseUrl: '/',
+  // GitHub Pages project site: https://charted-coding.github.io/charted-coding/
+  url: 'https://charted-coding.github.io',
+  baseUrl: '/charted-coding/',
 
-  organizationName: 'marmicode',
+  organizationName: 'charted-coding',
   projectName: 'charted-coding',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
