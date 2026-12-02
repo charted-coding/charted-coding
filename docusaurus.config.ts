@@ -77,15 +77,8 @@ const config: Config = {
             {label: 'Practices', to: '/docs/practices'},
           ],
         },
-        {
-          title: 'More',
-          items: [
-            {label: 'Watch the talk', href: 'https://www.youtube.com/watch?v=8z9tUsSoros'},
-            {label: 'Marmicode', href: 'https://marmicode.io'},
-          ],
-        },
       ],
-      copyright: `Charted Coding · An open methodology by Marmicode · ${new Date().getFullYear()}`,
+      copyright: `Charted Coding · Younes Jaaidi · ${new Date().getFullYear()}`,
     },
     prism: {
       theme: prismThemes.github,

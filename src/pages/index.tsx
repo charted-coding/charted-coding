@@ -10,7 +10,7 @@ const pains: Pain[] = [
   {
     title: 'Context-distance tax',
     description:
-      'Agents are too slow to watch, so we parallelize and keep switching topics. Every switch reloads context, and the further apart the topics, the higher the tax.',
+      'Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads context, and the further apart the topics, the higher the tax.',
     icon: (
       <>
         <path d="M7 7h10M7 7l3-3M7 7l3 3" />
@@ -55,13 +55,19 @@ const pains: Pain[] = [
   },
 ];
 
-type Principle = {title: string; summary: string; to: string};
+type Principle = {title: string; summary: ReactNode; to: string};
 
 const principles: Principle[] = [
   {
     title: 'Treasure human attention',
-    summary:
-      'Agents are cheap and tireless. Human attention is scarce, serial and unrewindable, so we optimize for it first.',
+    summary: (
+      <>
+        Agents are cheap, abundant, tireless, parallelizable and rewindable.
+        <br />
+        Human attention is expensive, scarce, quick to tire, serial and
+        unrewindable.
+      </>
+    ),
     to: '/docs/principles/treasure-human-attention',
   },
   {
@@ -103,18 +109,18 @@ function Hero() {
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.heroContent}>
         <p className={styles.eyebrow}>
-          <span className={styles.blink} />A methodology for cohesive teams
+          <span className={styles.blink} />A methodology for software development teams
         </p>
         <h1 id="hero-title" className={styles.heroTitle}>
           Chart before
           <br />
-          you sail.
+          you sail
         </h1>
-        <p className={styles.heroSubtitle}>But not too much.</p>
+        <p className={styles.heroSubtitle}>But not too much</p>
         <p className={styles.heroLead}>
-          Agents made building software nearly free. Keeping it cheap to change
-          is still the real challenge. Charted Coding is how crews keep a steady
-          heading: a short chart, small waypoints, early steering.
+          <span>Building software is relatively easy.</span>
+          <span>Keeping it working is harder.</span>
+          <strong>Keeping it cheap to change is the real challenge.</strong>
         </p>
         <div className={styles.actions}>
           <Link className={styles.buttonPrimary} to="/docs/intro">
@@ -183,9 +189,8 @@ function Pains() {
     <section className={styles.pains} aria-labelledby="pains-title">
       <div className={styles.container}>
         <div className={styles.sectionHeader}>
-          <p className={styles.kicker}>Weather report</p>
           <h2 id="pains-title" className={styles.sectionTitle}>
-            Four storms that sink crews
+            Four pains that sink crews
           </h2>
           <p className={styles.sectionLead}>
             Human attention is the scarcest and most fragile resource a crew
@@ -226,32 +231,36 @@ function Principles() {
     <section id="principles" className={styles.principles} aria-labelledby="principles-title">
       <div className={styles.principlesLayout}>
         <div className={styles.principlesIntro}>
-          <p className={styles.kicker}>Ship's articles</p>
           <h2 id="principles-title" className={styles.sectionTitle}>
             Six principles
           </h2>
-          <p className={styles.sectionLead}>
-            They answer the four storms. Each one is put to work by a handful
-            of practices: the design doc, spikes, waypoints, tests as the
-            contract, single-intent commits and chorus programming.
-          </p>
-          <Link className={styles.textLink} to="/docs/practices">
-            Explore the practices →
-          </Link>
+          <p className={styles.sectionLead}>They answer the four pains.</p>
         </div>
-        <ol className={styles.principleList}>
-          {principles.map((principle, index) => (
-            <li key={principle.title}>
-              <span className={styles.numeral}>{romanNumerals[index]}</span>
-              <div>
-                <Link to={principle.to} className={styles.principleTitle}>
-                  {principle.title}
-                </Link>
-                <p>{principle.summary}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <div className={styles.principlesBody}>
+          <ol className={styles.principleList}>
+            {principles.map((principle, index) => (
+              <li key={principle.title}>
+                <span className={styles.numeral}>{romanNumerals[index]}</span>
+                <div>
+                  <Link to={principle.to} className={styles.principleTitle}>
+                    {principle.title}
+                  </Link>
+                  <p>{principle.summary}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <div className={styles.practicesBridge}>
+            <p className={styles.sectionLead}>
+              Each principle is put to work by a handful of practices: the
+              design doc, spikes, waypoints, tests as the contract,
+              single-intent commits and chorus programming.
+            </p>
+            <Link className={styles.textLink} to="/docs/practices">
+              Explore the practices →
+            </Link>
+          </div>
+        </div>
       </div>
     </section>
   );
@@ -265,15 +274,12 @@ function SetSail() {
           Set sail.
         </h2>
         <p className={styles.sectionLead}>
-          Start with what Charted Coding is, then pick the practice your crew
+          Start with what Charted Coding is, then pick the practices your crew
           needs most.
         </p>
         <div className={styles.actions}>
           <Link className={styles.buttonPrimary} to="/docs/intro">
             Read the method
-          </Link>
-          <Link className={styles.buttonGhost} href="https://www.youtube.com/watch?v=8z9tUsSoros">
-            Watch the talk
           </Link>
         </div>
       </div>

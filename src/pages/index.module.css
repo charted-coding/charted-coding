@@ -106,8 +106,7 @@
   gap: 28px;
 }
 
-.eyebrow,
-.kicker {
+.eyebrow {
   margin: 0;
   font-family: var(--cc-font-mono);
   font-size: 13px;
@@ -159,6 +158,16 @@
   font-size: 19px;
   line-height: 1.6;
   color: var(--cc-mist);
+}
+
+.heroLead span,
+.heroLead strong {
+  display: block;
+}
+
+.heroLead strong {
+  font-weight: 600;
+  color: var(--cc-flare);
 }
 
 .actions {
@@ -369,10 +378,6 @@
   color: var(--cc-deep);
 }
 
-.principles .kicker {
-  color: #3e5b70;
-}
-
 .principles .sectionLead {
   color: #3e5b70;
 }
@@ -396,9 +401,21 @@
   gap: 16px;
 }
 
-.principleList {
+.principlesBody {
   flex: 999 1 560px;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.practicesBridge {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.principleList {
   margin: 0;
   padding: 0;
   list-style: none;
