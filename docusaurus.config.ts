@@ -8,7 +8,7 @@ const config: Config = {
   title: 'Charted Coding',
   tagline:
     'A methodology for cohesive software engineering teams building with AI agents.',
-  favicon: 'img/logo.svg',
+  favicon: 'img/favicon.svg',
 
   future: {
     v4: true,
