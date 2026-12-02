@@ -1,43 +1,23 @@
-# Website
+# 🧭 Charted Coding
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+**Chart before you sail, but not too much.**
 
-## Installation
+Charted Coding is a methodology for software development teams building with AI agents.
 
-```bash
-npm install
-```
+- Building software is relatively easy.
+- Keeping it working is harder.
+- Keeping it cheap to change is the real challenge.
 
-**Note**: feel free to use the package manager of your choice.
+The crew writes a short design doc, splits the work into waypoints that can ship without breaking anything, and lands each one in small steps: scaffold, red, green.
 
-## Local Development
+👉 **Read it at [chartedcoding.dev](https://chartedcoding.dev)**
 
-```bash
-npm run start
-```
+## Contributing
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
+This repository holds the website, built with [Docusaurus](https://docusaurus.io/). Every push to `main` deploys it to GitHub Pages.
 
 ```bash
-npm run build
+pnpm install
+pnpm start   # dev server at http://localhost:3000
+pnpm build   # production build in ./build
 ```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
