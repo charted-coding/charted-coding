@@ -44,7 +44,7 @@ const pains: Pain[] = [
   {
     title: 'Solo-silos',
     description:
-      'Each person tunnels through their own feature with their own agents. Nobody is around to ask "Why are you doing that?" and hear "You\'re right, no need."',
+      'Each person tunnels through their own feature with their own agents. Nobody overhears "We need X," asks "Why?", and gets back "You\'re right, we don\'t."',
     icon: (
       <>
         <rect x="3" y="4" width="6" height="16" rx="1" />
