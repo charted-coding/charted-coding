@@ -125,7 +125,7 @@ function Hero() {
         </p>
         <div className={styles.actions}>
           <Link className={styles.buttonPrimary} to="/docs/intro">
-            Read the method
+            Come aboard
           </Link>
           <a className={styles.buttonGhost} href="#principles">
             See the principles
