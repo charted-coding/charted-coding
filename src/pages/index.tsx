@@ -10,7 +10,7 @@ const pains: Pain[] = [
   {
     title: 'Context-distance tax',
     description:
-      'Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads context, and the further apart the topics, the higher the tax.',
+      'Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads the context in our heads, and the further apart the topics, the higher the tax.',
     icon: (
       <>
         <path d="M7 7h10M7 7l3-3M7 7l3 3" />
@@ -234,7 +234,7 @@ function Principles() {
           <h2 id="principles-title" className={styles.sectionTitle}>
             Six principles
           </h2>
-          <p className={styles.sectionLead}>They answer the four pains.</p>
+          <p className={styles.sectionLead}>That answer the four pains.</p>
         </div>
         <div className={styles.principlesBody}>
           <ol className={styles.principleList}>
