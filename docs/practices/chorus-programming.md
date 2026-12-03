@@ -13,6 +13,6 @@ Several humans, two or three at most, with a set of shared agents, build one fea
 
 Review happens as the work lands. Reviewing what we built together takes minutes, because nobody has to discover what the intent was or why the plan changed mid-course.
 
-It needs live communication (an open huddle, a shared screen), fast tests and trunk-based development.
+It needs everyone in the same room, physical or virtual: mics open, every screen a glance away. It also needs fast tests.
 
 It changes habits, so it is hard to introduce, but it is an acquired taste: crews that try it usually end up liking it.
