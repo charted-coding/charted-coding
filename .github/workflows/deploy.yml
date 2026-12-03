@@ -41,8 +41,34 @@ jobs:
         with:
           path: build
 
+  social-card:
+    # arm64 matches Apple Silicon, so the card rendered in the Playwright Docker
+    # image here is pixel-identical to the one generated locally.
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check social card is up to date
+        run: pnpm social-card --check
+
+      - name: Upload social card diff
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-card-check
+          path: build/social-card-check
+
   deploy:
-    needs: build
+    needs: [build, social-card]
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -4,18 +4,31 @@
  * landing page hero, so the card always matches the site's text and artwork.
  *
  * Usage:
- *   pnpm social-card                          # builds the site, serves it, captures the hero
- *   pnpm social-card --skip-build             # reuse the existing ./build
+ *   pnpm social-card                 # build, serve, capture into static/img/social-card.png
+ *   pnpm social-card --skip-build    # reuse the existing ./build
  *   pnpm social-card --url http://localhost:3000/   # capture a running dev server
- *   pnpm social-card --out static/img/social-card.png
+ *   pnpm social-card --check         # CI: fail if the committed card is stale
  *
  * Commit the generated image: it lives in static/, so the next build ships it.
+ *
+ * Rendering happens in the official Playwright Docker image (matching the
+ * installed Playwright version) so the output is pixel-identical on every
+ * machine with the same CPU architecture: macOS and Linux anti-alias text and
+ * curves differently, which would make --check fail for no reason. CI runs on
+ * arm64 to match Apple Silicon. Pass --no-docker to render with the local
+ * browser instead (output is then not comparable with CI).
+ *
+ * --check renders to build/social-card-check/ and compares with the committed
+ * card; on mismatch it writes diff.png there and exits 1.
  */
 import { spawn, spawnSync } from "node:child_process";
-import { mkdir } from "node:fs/promises";
-import { dirname, resolve } from "node:path";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+import { dirname, relative, resolve } from "node:path";
 import { parseArgs } from "node:util";
+import pixelmatch from "pixelmatch";
 import { chromium } from "playwright";
+import { PNG } from "pngjs";
 
 const WIDTH = 1200;
 const HEIGHT = 630;
@@ -27,10 +40,16 @@ const { values: args } = parseArgs({
     out: { type: "string", default: "static/img/social-card.png" },
     "skip-build": { type: "boolean", default: false },
     scale: { type: "string", default: "1" },
+    check: { type: "boolean", default: false },
+    "max-diff": { type: "string", default: "0" },
+    docker: { type: "boolean", default: true },
+    "no-docker": { type: "boolean", default: false },
   },
 });
 
-const outPath = resolve(args.out);
+const useDocker = args.docker && !args["no-docker"];
+const committedPath = resolve(args.out);
+const outPath = args.check ? resolve("build/social-card-check/actual.png") : committedPath;
 
 let server;
 let url = args.url;
@@ -40,16 +59,26 @@ try {
     if (!args["skip-build"]) {
       run("pnpm", ["build"]);
     }
-    server = spawn("pnpm", ["docusaurus", "serve", "--port", String(PORT), "--no-open"], {
-      stdio: "ignore",
-      detached: true,
-    });
+    // Bind every interface so the Docker container can reach the host.
+    server = spawn(
+      "pnpm",
+      ["docusaurus", "serve", "--port", String(PORT), "--host", "0.0.0.0", "--no-open"],
+      { stdio: "ignore", detached: true },
+    );
     url = `http://localhost:${PORT}/`;
     await waitForServer(url);
   }
 
-  await capture(url, outPath);
-  console.log(`Social card written to ${outPath}`);
+  if (useDocker) {
+    process.exitCode = runInDocker(url);
+  } else {
+    await capture(url, outPath);
+    if (args.check) {
+      process.exitCode = (await compare(committedPath, outPath)) ? 0 : 1;
+    } else {
+      console.log(`Social card written to ${outPath}`);
+    }
+  }
 } finally {
   if (server) {
     // Kill the whole process group (pnpm -> docusaurus).
@@ -57,8 +86,64 @@ try {
   }
 }
 
+/** Re-runs this script with --no-docker inside the Playwright image. */
+function runInDocker(hostUrl) {
+  const require = createRequire(import.meta.url);
+  const { version } = require("playwright/package.json");
+  const image = `mcr.microsoft.com/playwright:v${version}-noble`;
+  const containerUrl = hostUrl.replace(/\/\/(localhost|127\.0\.0\.1)\b/, "//host.docker.internal");
+  const cwd = process.cwd();
+  const user =
+    process.platform === "linux" ? ["--user", `${process.getuid()}:${process.getgid()}`] : [];
+
+  const scriptArgs = [
+    relative(cwd, new URL(import.meta.url).pathname),
+    "--no-docker",
+    "--url",
+    containerUrl,
+    "--out",
+    relative(cwd, committedPath),
+    "--scale",
+    args.scale,
+    "--max-diff",
+    args["max-diff"],
+    ...(args.check ? ["--check"] : []),
+  ];
+
+  console.log(`Rendering in ${image}`);
+  const result = spawnSync(
+    "docker",
+    [
+      "run",
+      "--rm",
+      "--add-host=host.docker.internal:host-gateway",
+      "--ipc=host",
+      ...user,
+      "-e",
+      "HOME=/tmp",
+      "-v",
+      `${cwd}:/work`,
+      "-w",
+      "/work",
+      image,
+      "node",
+      ...scriptArgs,
+    ],
+    { stdio: "inherit" },
+  );
+  if (result.error) throw result.error;
+  return result.status ?? 1;
+}
+
 async function capture(pageUrl, path) {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({
+    // Avoid platform font-rendering quirks (subpixel positioning, LCD text).
+    args: [
+      "--font-render-hinting=none",
+      "--disable-font-subpixel-positioning",
+      "--disable-lcd-text",
+    ],
+  });
   try {
     const page = await browser.newPage({
       viewport: { width: WIDTH, height: HEIGHT },
@@ -119,6 +204,39 @@ async function capture(pageUrl, path) {
   } finally {
     await browser.close();
   }
+}
+
+async function compare(expectedPath, actualPath) {
+  const expected = PNG.sync.read(await readFile(expectedPath));
+  const actual = PNG.sync.read(await readFile(actualPath));
+  const stale = "The social card is out of date. Run `pnpm social-card` and commit the result.";
+
+  if (expected.width !== actual.width || expected.height !== actual.height) {
+    console.error(
+      `${stale}\nSize changed: ${expected.width}x${expected.height} -> ${actual.width}x${actual.height}`,
+    );
+    return false;
+  }
+
+  const { width, height } = expected;
+  const diff = new PNG({ width, height });
+  const diffPixels = pixelmatch(expected.data, actual.data, diff.data, width, height, {
+    threshold: 0.1,
+    includeAA: false,
+  });
+  const diffPercent = (diffPixels / (width * height)) * 100;
+  const maxDiff = Number(args["max-diff"]);
+  const summary = `${diffPixels} differing pixels (${diffPercent.toFixed(3)}%, max ${maxDiff}%)`;
+
+  if (diffPercent <= maxDiff) {
+    console.log(`Social card is up to date: ${summary}`);
+    return true;
+  }
+
+  const diffPath = resolve(dirname(actualPath), "diff.png");
+  await writeFile(diffPath, PNG.sync.write(diff));
+  console.error(`${stale}\n${summary}\nRendered: ${actualPath}\nDiff: ${diffPath}`);
+  return false;
 }
 
 function run(cmd, cmdArgs) {

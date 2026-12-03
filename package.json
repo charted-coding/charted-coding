@@ -34,7 +34,9 @@
     "@docusaurus/types": "3.10.2",
     "@types/react": "^19.0.0",
     "oxfmt": "0.81.0",
+    "pixelmatch": "8.0.0",
     "playwright": "1.65.2",
+    "pngjs": "7.0.0",
     "typescript": "~6.0.2"
   },
   "browserslist": {
