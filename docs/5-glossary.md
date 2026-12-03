@@ -80,7 +80,7 @@ One person tunneling through their own feature with their own agents.
 
 ## Steer
 
-Correcting the course along the way. Commits are the intent and steering history.
+Correcting the course along the way. Commits are a nice spot to record the intent and the steering history.
 
 ## Stop threshold
 
