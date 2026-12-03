@@ -1,18 +1,18 @@
-import type {ReactNode} from 'react';
-import Link from '@docusaurus/Link';
-import Layout from '@theme/Layout';
+import type { ReactNode } from "react";
+import Link from "@docusaurus/Link";
+import Layout from "@theme/Layout";
 
-import {NewsletterForm} from '../components/newsletter-form';
+import { NewsletterForm } from "../components/newsletter-form";
 
-import styles from './index.module.css';
+import styles from "./index.module.css";
 
-type Pain = {title: string; description: string; icon: ReactNode};
+type Pain = { title: string; description: string; icon: ReactNode };
 
 const pains: Pain[] = [
   {
-    title: 'Context-distance tax',
+    title: "Context-distance tax",
     description:
-      'Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads the context in our heads, and the further apart the topics, the higher the tax.',
+      "Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads the context in our heads, and the further apart the topics, the higher the tax.",
     icon: (
       <>
         <path d="M7 7h10M7 7l3-3M7 7l3 3" />
@@ -21,9 +21,9 @@ const pains: Pain[] = [
     ),
   },
   {
-    title: 'Review fatigue',
+    title: "Review fatigue",
     description:
-      'It hits whatever we review: code, visual changes or research summaries. Beyond a threshold, we stop reading and start rubber-stamping.',
+      "It hits whatever we review: code, visual changes or research summaries. Beyond a threshold, we stop reading and start rubber-stamping.",
     icon: (
       <>
         <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
@@ -32,9 +32,9 @@ const pains: Pain[] = [
     ),
   },
   {
-    title: 'Drift',
+    title: "Drift",
     description:
-      'The product moves away from the intent through small choices nobody consciously made. Steering late is expensive and leaves leftovers from the bad paths.',
+      "The product moves away from the intent through small choices nobody consciously made. Steering late is expensive and leaves leftovers from the bad paths.",
     icon: (
       <>
         <circle cx="12" cy="12" r="9" />
@@ -44,7 +44,7 @@ const pains: Pain[] = [
     ),
   },
   {
-    title: 'Solo-silos',
+    title: "Solo-silos",
     description:
       'Each person tunnels through their own feature with their own agents. Nobody overhears "We need X," asks "Why?", and gets back "You\'re right, we don\'t."',
     icon: (
@@ -57,11 +57,11 @@ const pains: Pain[] = [
   },
 ];
 
-type Principle = {title: string; summary: ReactNode; to: string};
+type Principle = { title: string; summary: ReactNode; to: string };
 
 const principles: Principle[] = [
   {
-    title: 'Treasure human attention',
+    title: "Treasure human attention",
     summary: (
       <>
         Agents are cheap, abundant, tireless, parallelizable and rewindable.
@@ -70,48 +70,49 @@ const principles: Principle[] = [
         unrewindable.
       </>
     ),
-    to: '/docs/principles/treasure-human-attention',
+    to: "/docs/principles/treasure-human-attention",
   },
   {
-    title: 'Chart before you sail, but not too much',
+    title: "Chart before you sail, but not too much",
     summary:
-      'The crew agrees on the intent in a short design doc before any agent writes code. Then it stops charting.',
-    to: '/docs/principles/chart-before-you-sail',
+      "The crew agrees on the intent in a short design doc before any agent writes code. Then it stops charting.",
+    to: "/docs/principles/chart-before-you-sail",
   },
   {
-    title: 'Small, reversible steps',
+    title: "Small, reversible steps",
     summary:
-      'Each step is small enough to verify in one sitting and cheap enough to throw away. Rewinding often beats steering.',
-    to: '/docs/principles/small-reversible-steps',
+      "Each step is small enough to verify in one sitting and cheap enough to throw away. Rewinding often beats steering.",
+    to: "/docs/principles/small-reversible-steps",
   },
   {
-    title: 'Fast feedback is cheap, slow feedback is a tax',
+    title: "Fast feedback is cheap, slow feedback is a tax",
     summary:
-      'Feedback that arrives in seconds finds us still holding the context. An hour later, it costs a context switch.',
-    to: '/docs/principles/fast-feedback',
+      "Feedback that arrives in seconds finds us still holding the context. An hour later, it costs a context switch.",
+    to: "/docs/principles/fast-feedback",
   },
   {
-    title: 'Care for your readers',
+    title: "Care for your readers",
     summary:
-      'Everything a human must read competes for the same attention. Keep it short, and keep the signal apart from the noise.',
-    to: '/docs/principles/care-for-your-readers',
+      "Everything a human must read competes for the same attention. Keep it short, and keep the signal apart from the noise.",
+    to: "/docs/principles/care-for-your-readers",
   },
   {
-    title: 'Sail as one crew',
+    title: "Sail as one crew",
     summary:
-      'One goal at a time, crucial decisions discussed together, so nobody ends up alone on a knowledge island.',
-    to: '/docs/principles/sail-as-one-crew',
+      "One goal at a time, crucial decisions discussed together, so nobody ends up alone on a knowledge island.",
+    to: "/docs/principles/sail-as-one-crew",
   },
 ];
 
-const romanNumerals = ['I', 'II', 'III', 'IV', 'V', 'VI'];
+const romanNumerals = ["I", "II", "III", "IV", "V", "VI"];
 
 function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.heroContent}>
         <p className={styles.eyebrow}>
-          <span className={styles.blink} />A methodology for software development crews
+          <span className={styles.blink} />A set of practices for software
+          engineering crews
         </p>
         <h1 id="hero-title" className={styles.heroTitle}>
           Chart before
@@ -142,14 +143,33 @@ function Hero() {
               vectorEffect="non-scaling-stroke"
             />
           </svg>
-          <span className={styles.routeStart} style={{left: '0%', top: '78%'}} />
-          <span className={styles.routeWaypoint} style={{left: '56%', top: '20%'}} />
+          <span
+            className={styles.routeStart}
+            style={{ left: "0%", top: "78%" }}
+          />
+          <span
+            className={styles.routeWaypoint}
+            style={{ left: "56%", top: "20%" }}
+          />
         </div>
         <div className={styles.boat}>
           <svg viewBox="0 0 240 200" width="100%">
             <path d="M120 18 L148 27 L120 36 Z" fill="#FF7A45" />
-            <line x1="120" y1="16" x2="120" y2="148" stroke="#E8F1F2" strokeWidth="4" strokeLinecap="round" />
-            <path d="M126 30 L126 140 L206 140 Z" fill="#E8F1F2" stroke="#9FB6C7" strokeWidth="1" />
+            <line
+              x1="120"
+              y1="16"
+              x2="120"
+              y2="148"
+              stroke="#E8F1F2"
+              strokeWidth="4"
+              strokeLinecap="round"
+            />
+            <path
+              d="M126 30 L126 140 L206 140 Z"
+              fill="#E8F1F2"
+              stroke="#9FB6C7"
+              strokeWidth="1"
+            />
             <path
               d="M115 22 C 58 38, 18 98, 30 145 Q 70 147, 110 140 Q 116 80, 115 22 Z"
               fill="#C9D9E3"
@@ -157,8 +177,21 @@ function Hero() {
               strokeWidth="1"
               strokeLinejoin="round"
             />
-            <path d="M14 148 L226 148 L196 186 L44 186 Z" fill="#0E2C47" stroke="#E8F1F2" strokeWidth="3" strokeLinejoin="round" />
-            <line x1="28" y1="160" x2="214" y2="160" stroke="#FF7A45" strokeWidth="3" />
+            <path
+              d="M14 148 L226 148 L196 186 L44 186 Z"
+              fill="#0E2C47"
+              stroke="#E8F1F2"
+              strokeWidth="3"
+              strokeLinejoin="round"
+            />
+            <line
+              x1="28"
+              y1="160"
+              x2="214"
+              y2="160"
+              stroke="#FF7A45"
+              strokeWidth="3"
+            />
             <circle cx="86" cy="172" r="4" fill="#E2B04A" />
             <circle cx="120" cy="172" r="4" fill="#E2B04A" />
             <circle cx="154" cy="172" r="4" fill="#E2B04A" />
@@ -182,11 +215,22 @@ function Wave({
   fill: string;
   crest: number;
 }) {
-  const segments = Array.from({length: 15}, (_, i) => `T${(i + 2) * 180} 60`).join(' ');
+  const segments = Array.from(
+    { length: 15 },
+    (_, i) => `T${(i + 2) * 180} 60`,
+  ).join(" ");
   return (
     <div className={`${styles.wave} ${className}`} aria-hidden="true">
-      <svg viewBox="0 0 2880 120" preserveAspectRatio="none" width="100%" height="100%">
-        <path d={`M0 60 Q90 ${crest} 180 60 ${segments} L2880 120 L0 120 Z`} fill={fill} />
+      <svg
+        viewBox="0 0 2880 120"
+        preserveAspectRatio="none"
+        width="100%"
+        height="100%"
+      >
+        <path
+          d={`M0 60 Q90 ${crest} 180 60 ${segments} L2880 120 L0 120 Z`}
+          fill={fill}
+        />
       </svg>
     </div>
   );
@@ -218,7 +262,8 @@ function Pains() {
                 strokeWidth="1.6"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                aria-hidden="true">
+                aria-hidden="true"
+              >
                 {pain.icon}
               </svg>
               <h3>{pain.title}</h3>
@@ -236,7 +281,11 @@ function Pains() {
 
 function Principles() {
   return (
-    <section id="principles" className={styles.principles} aria-labelledby="principles-title">
+    <section
+      id="principles"
+      className={styles.principles}
+      aria-labelledby="principles-title"
+    >
       <div className={styles.principlesLayout}>
         <div className={styles.principlesIntro}>
           <h2 id="principles-title" className={styles.sectionTitle}>
@@ -278,7 +327,8 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Chart before you sail"
-      description="Charted Coding: a methodology for cohesive software engineering teams building with AI agents.">
+      description="Charted Coding: a set of practices for software engineering crews."
+    >
       <main className={styles.page}>
         <Hero />
         <Pains />

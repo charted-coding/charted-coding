@@ -2,7 +2,7 @@
 
 **Chart before you sail, but not too much.**
 
-Charted Coding is a methodology for software development teams building with AI agents.
+Charted Coding is a set of practices for software engineering crews building with AI agents.
 
 - Building software is relatively easy.
 - Keeping it working is harder.

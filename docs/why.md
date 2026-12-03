@@ -3,11 +3,11 @@ sidebar_position: 2
 title: Why Charted Coding
 ---
 
-Human attention is the scarcest and most fragile resource a crew has. A methodology must be engineered around it. When attention runs out, nobody notices the software drifting off course, and the cost of change climbs.
+Human attention is the scarcest and most fragile resource a crew has. When it runs out, nobody notices the software drifting off course, and the cost of change climbs. So the way a crew works has to be designed around it.
 
 This was true before coding agents. It is even more true today, and not only because agents produce more code than we can absorb.
 
-Even in the least attended setup, humans still verify some changes, or some proof of those changes. The moment humans are in the mix, the methodology must embrace human nature and its limits.
+Even in the least attended setup, humans still verify some changes, or some proof of those changes. The moment humans are in the mix, the way the crew works must embrace human nature and its limits.
 
 Crews that ignore this meet the same four pains:
 
