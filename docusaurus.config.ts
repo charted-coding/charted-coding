@@ -44,6 +44,9 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        googleTagManager: {
+          containerId: 'GTM-5HJL96Q3',
+        },
       } satisfies Preset.Options,
     ],
   ],
