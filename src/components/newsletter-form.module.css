@@ -78,3 +78,23 @@
   opacity: 0.6;
   cursor: not-allowed;
 }
+
+.success {
+  margin: 0;
+  font-weight: 500;
+  color: var(--ifm-color-success-darkest);
+}
+
+[data-theme='dark'] .success {
+  color: var(--ifm-color-success-lightest);
+}
+
+.error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ifm-color-danger-dark);
+}
+
+[data-theme='dark'] .error {
+  color: var(--ifm-color-danger-light);
+}
