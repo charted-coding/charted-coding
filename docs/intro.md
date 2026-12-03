@@ -22,15 +22,7 @@ flowchart LR
   spike["🧪 Spikes<br/>👤 👤 🤖 🤖"] --> doc["📝 Design doc*<br/>👤 👤 🤖 🤖"]
   subgraph w1 ["Waypoint 1<br/>🤖 🤖<br/><i>Autopilot</i>"]
     direction TB
-    subgraph dev ["dev agent"]
-      direction TB
-      a1[scaffold] --> a2[red] --> a3[green]
-    end
-    subgraph perf ["perf agent"]
-      direction TB
-      a4[performance fix]
-    end
-    dev --> perf
+    a1[scaffold] --> a2[red] --> a3[green] --> a4[performance fix]
   end
   subgraph w2 ["Waypoint 2<br/>👤 👤 🤖 🤖<br/><i>Hands on helm</i>"]
     direction TB
@@ -49,8 +41,6 @@ flowchart LR
   class doc,b2,c2 attention
   class w1,w3 group
   class w2 helm
-  classDef agent fill:transparent,stroke:#888
-  class dev,perf agent
 ```
 
 🟧 _Where human attention goes._
