@@ -111,7 +111,7 @@ function Hero() {
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.heroContent}>
         <p className={styles.eyebrow}>
-          <span className={styles.blink} />A methodology for software development teams
+          <span className={styles.blink} />A methodology for software development crews
         </p>
         <h1 id="hero-title" className={styles.heroTitle}>
           Chart before
