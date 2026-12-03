@@ -3,7 +3,8 @@ sidebar_position: 1
 title: Treasure human attention
 ---
 
-Agents are cheap, abundant, tireless, parallelizable and rewindable. Human attention is expensive, scarce, quick to tire, serial and unrewindable.
+Agents are cheap, abundant, tireless, parallelizable and rewindable.\
+Human attention is expensive, scarce, quick to tire, serial and unrewindable.
 
 So we optimize for human attention before we optimize for agents.
 
@@ -18,4 +19,4 @@ One day they do. There is a performance issue, and the fix is a deep technical c
 
 It is like an autopilot that asks what to do only once the boat is in the middle of a storm. With hands on the helm more often, the crew might have seen the storm coming and steered around it.
 
-Steering blind is not free in the meantime either. It becomes a stream of small corrections, a little north, then a little south. Each interruption drains attention, slows us down and can push us off course.
+Steering blind is not free in the meantime either. It becomes a stream of small corrections, a little north, then a little east. Each interruption drains attention, slows us down and can push us off course.
