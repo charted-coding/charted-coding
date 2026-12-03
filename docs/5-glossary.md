@@ -96,4 +96,13 @@ A thin slice of work that can ship to production without breaking anything, even
 
 ## Wiprecation
 
-Marking stub code as work in progress (🚧) so unfinished code can land without noise.
+Marking stub code as work in progress (🚧) so unfinished code can land without noise and without being used by mistake.
+
+```ts
+/**
+ * @deprecated 🚧 work in progress
+ */
+export function applyDiscount(cart: Cart, code: string): Cart {
+  throw new Error("🚧 work in progress");
+}
+```
