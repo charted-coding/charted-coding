@@ -2,6 +2,8 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 
+import {NewsletterForm} from '../components/newsletter-form';
+
 import styles from './index.module.css';
 
 type Pain = {title: string; description: string; icon: ReactNode};
@@ -275,6 +277,9 @@ export default function Home(): ReactNode {
         <Hero />
         <Pains />
         <Principles />
+        <section className={styles.newsletter}>
+          <NewsletterForm />
+        </section>
       </main>
     </Layout>
   );
