@@ -11,10 +11,10 @@
   --cc-rust: #b4441c;
   --cc-brass: #e2b04a;
 
-  --cc-font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
-  --cc-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --cc-font-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --cc-font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --ifm-font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --ifm-font-family-base: "Inter", system-ui, -apple-system, sans-serif;
   --ifm-font-family-monospace: var(--cc-font-mono);
   --ifm-heading-font-weight: 600;
 
@@ -32,7 +32,7 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-[data-theme='dark'] {
+[data-theme="dark"] {
   --ifm-color-primary: #ff7a45;
   --ifm-color-primary-dark: #ff6426;
   --ifm-color-primary-darker: #ff5916;
@@ -113,7 +113,7 @@
 
 /* Light mode: emphasis-100 nearly matches the page background, so use white
    cards with a stronger border. */
-[data-theme='light'] .docusaurus-mermaid-container .node.default > :is(rect, path) {
+[data-theme="light"] .docusaurus-mermaid-container .node.default > :is(rect, path) {
   fill: #fff !important;
   stroke: var(--ifm-color-emphasis-500) !important;
 }

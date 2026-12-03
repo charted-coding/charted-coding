@@ -66,8 +66,7 @@ const principles: Principle[] = [
       <>
         Agents are cheap, abundant, tireless, parallelizable and rewindable.
         <br />
-        Human attention is expensive, scarce, quick to tire, serial and
-        unrewindable.
+        Human attention is expensive, scarce, quick to tire, serial and unrewindable.
       </>
     ),
     to: "/docs/principles/treasure-human-attention",
@@ -111,8 +110,7 @@ function Hero() {
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.heroContent}>
         <p className={styles.eyebrow}>
-          <span className={styles.blink} />A set of practices for software
-          engineering crews
+          <span className={styles.blink} />A set of practices for software engineering crews
         </p>
         <h1 id="hero-title" className={styles.heroTitle}>
           Chart before
@@ -143,14 +141,8 @@ function Hero() {
               vectorEffect="non-scaling-stroke"
             />
           </svg>
-          <span
-            className={styles.routeStart}
-            style={{ left: "0%", top: "78%" }}
-          />
-          <span
-            className={styles.routeWaypoint}
-            style={{ left: "56%", top: "20%" }}
-          />
+          <span className={styles.routeStart} style={{ left: "0%", top: "78%" }} />
+          <span className={styles.routeWaypoint} style={{ left: "56%", top: "20%" }} />
         </div>
         <div className={styles.boat}>
           <svg viewBox="0 0 240 200" width="100%">
@@ -164,12 +156,7 @@ function Hero() {
               strokeWidth="4"
               strokeLinecap="round"
             />
-            <path
-              d="M126 30 L126 140 L206 140 Z"
-              fill="#E8F1F2"
-              stroke="#9FB6C7"
-              strokeWidth="1"
-            />
+            <path d="M126 30 L126 140 L206 140 Z" fill="#E8F1F2" stroke="#9FB6C7" strokeWidth="1" />
             <path
               d="M115 22 C 58 38, 18 98, 30 145 Q 70 147, 110 140 Q 116 80, 115 22 Z"
               fill="#C9D9E3"
@@ -184,14 +171,7 @@ function Hero() {
               strokeWidth="3"
               strokeLinejoin="round"
             />
-            <line
-              x1="28"
-              y1="160"
-              x2="214"
-              y2="160"
-              stroke="#FF7A45"
-              strokeWidth="3"
-            />
+            <line x1="28" y1="160" x2="214" y2="160" stroke="#FF7A45" strokeWidth="3" />
             <circle cx="86" cy="172" r="4" fill="#E2B04A" />
             <circle cx="120" cy="172" r="4" fill="#E2B04A" />
             <circle cx="154" cy="172" r="4" fill="#E2B04A" />
@@ -206,31 +186,12 @@ function Hero() {
   );
 }
 
-function Wave({
-  className,
-  fill,
-  crest,
-}: {
-  className: string;
-  fill: string;
-  crest: number;
-}) {
-  const segments = Array.from(
-    { length: 15 },
-    (_, i) => `T${(i + 2) * 180} 60`,
-  ).join(" ");
+function Wave({ className, fill, crest }: { className: string; fill: string; crest: number }) {
+  const segments = Array.from({ length: 15 }, (_, i) => `T${(i + 2) * 180} 60`).join(" ");
   return (
     <div className={`${styles.wave} ${className}`} aria-hidden="true">
-      <svg
-        viewBox="0 0 2880 120"
-        preserveAspectRatio="none"
-        width="100%"
-        height="100%"
-      >
-        <path
-          d={`M0 60 Q90 ${crest} 180 60 ${segments} L2880 120 L0 120 Z`}
-          fill={fill}
-        />
+      <svg viewBox="0 0 2880 120" preserveAspectRatio="none" width="100%" height="100%">
+        <path d={`M0 60 Q90 ${crest} 180 60 ${segments} L2880 120 L0 120 Z`} fill={fill} />
       </svg>
     </div>
   );
@@ -245,9 +206,8 @@ function Pains() {
             Four pains that sink crews
           </h2>
           <p className={styles.sectionLead}>
-            Human attention is the scarcest and most fragile resource a crew
-            has. When it runs out, nobody notices the software drifting off
-            course, and the cost of change climbs.
+            Human attention is the scarcest and most fragile resource a crew has. When it runs out,
+            nobody notices the software drifting off course, and the cost of change climbs.
           </p>
         </div>
         <div className={styles.painGrid}>
@@ -281,11 +241,7 @@ function Pains() {
 
 function Principles() {
   return (
-    <section
-      id="principles"
-      className={styles.principles}
-      aria-labelledby="principles-title"
-    >
+    <section id="principles" className={styles.principles} aria-labelledby="principles-title">
       <div className={styles.principlesLayout}>
         <div className={styles.principlesIntro}>
           <h2 id="principles-title" className={styles.sectionTitle}>
@@ -309,9 +265,8 @@ function Principles() {
           </ol>
           <div className={styles.practicesBridge}>
             <p className={styles.sectionLead}>
-              Each principle is put to work by a handful of practices: the
-              design doc, spikes, waypoints, tests as the contract,
-              single-intent commits and chorus programming.
+              Each principle is put to work by a handful of practices: the design doc, spikes,
+              waypoints, tests as the contract, single-intent commits and chorus programming.
             </p>
             <Link className={styles.textLink} to="/docs/practices">
               Explore the practices →
