@@ -69,6 +69,7 @@ const config: Config = {
         srcDark: 'img/logo-dark.svg',
       },
       items: [
+        {to: '/docs/intro', label: 'What', position: 'left'},
         {to: '/docs/why', label: 'Why', position: 'left'},
         {to: '/docs/principles', label: 'Principles', position: 'left'},
         {to: '/docs/practices', label: 'Practices', position: 'left'},
