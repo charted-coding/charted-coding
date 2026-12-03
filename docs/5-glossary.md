@@ -16,7 +16,7 @@ Writing the red test before seeing the agent's draft, so its solution can't anch
 
 ## Autonomy dial
 
-The level of supervision set for a task, from hands on the helm (a live session with an agent) to autopilot (agents that kick in when something happens, like a new issue or a failing build, and get the job done on their own).
+The level of supervision set for a task, from hands on the helm (a live session with an agent) to autopilot (agents that kick in when something happens and get the job done on their own).
 
 ## Backpressure
 
