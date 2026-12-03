@@ -461,32 +461,6 @@
   color: var(--cc-rust);
 }
 
-/* Set sail */
-
-.sail {
-  padding: 120px 24px;
-  background-color: var(--cc-night);
-  background-image: radial-gradient(circle at 50% 0%, rgba(255, 122, 69, 0.16), transparent 55%);
-}
-
-.sailContent {
-  max-width: 1280px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.sailTitle {
-  margin: 0;
-  font-family: var(--cc-font-display);
-  font-weight: 900;
-  font-size: clamp(72px, 10vw, 144px);
-  line-height: 0.86;
-  text-transform: uppercase;
-  color: var(--cc-foam);
-}
-
 @media (max-width: 640px) {
   .hero {
     --voyage-height: 230px;

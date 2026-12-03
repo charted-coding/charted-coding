@@ -266,27 +266,6 @@ function Principles() {
   );
 }
 
-function SetSail() {
-  return (
-    <section className={styles.sail} aria-labelledby="sail-title">
-      <div className={styles.sailContent}>
-        <h2 id="sail-title" className={styles.sailTitle}>
-          Set sail
-        </h2>
-        <p className={styles.sectionLead}>
-          Start with what Charted Coding is, then pick the practices your crew
-          needs most.
-        </p>
-        <div className={styles.actions}>
-          <Link className={styles.buttonPrimary} to="/docs/intro">
-            Read the method
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export default function Home(): ReactNode {
   return (
     <Layout
@@ -296,7 +275,6 @@ export default function Home(): ReactNode {
         <Hero />
         <Pains />
         <Principles />
-        <SetSail />
       </main>
     </Layout>
   );
