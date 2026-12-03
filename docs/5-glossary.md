@@ -64,7 +64,7 @@ Sailing the course waypoint by waypoint: Scaffold → Red → Green.
 
 ## Red
 
-The stage where tests are written from the design doc's testing strategy, and fail.
+The stage where tests are written from the design doc's testing strategy, and fail because the behavior they test is not implemented yet.
 
 ## Review fatigue
 
