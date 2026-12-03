@@ -150,7 +150,13 @@ function Hero() {
             <path d="M120 18 L148 27 L120 36 Z" fill="#FF7A45" />
             <line x1="120" y1="16" x2="120" y2="148" stroke="#E8F1F2" strokeWidth="4" strokeLinecap="round" />
             <path d="M126 30 L126 140 L206 140 Z" fill="#E8F1F2" stroke="#9FB6C7" strokeWidth="1" />
-            <path d="M114 44 L114 140 L46 140 Z" fill="#C9D9E3" />
+            <path
+              d="M115 22 C 58 38, 18 98, 30 145 Q 70 147, 110 140 Q 116 80, 115 22 Z"
+              fill="#C9D9E3"
+              stroke="#9FB6C7"
+              strokeWidth="1"
+              strokeLinejoin="round"
+            />
             <path d="M14 148 L226 148 L196 186 L44 186 Z" fill="#0E2C47" stroke="#E8F1F2" strokeWidth="3" strokeLinejoin="round" />
             <line x1="28" y1="160" x2="214" y2="160" stroke="#FF7A45" strokeWidth="3" />
             <circle cx="86" cy="172" r="4" fill="#E2B04A" />
