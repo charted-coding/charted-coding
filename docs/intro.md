@@ -26,7 +26,7 @@ flowchart LR
   end
   subgraph w2 ["Waypoint 2<br/>👤 👤 🤖 🤖<br/><i>Hands on helm</i>"]
     direction TB
-    b1["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"] --> b2["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"] --> b3["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]
+    b1["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"] --> b2["payment rules"] --> b3["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]
   end
   subgraph w3 ["Waypoint 3<br/>🤖 🤖<br/><i>Autopilot</i>"]
     direction TB
@@ -38,7 +38,7 @@ flowchart LR
   classDef attention fill:#e8602c,stroke:#e8602c,color:#fff
   classDef group fill:transparent,stroke:#888,stroke-dasharray:4 4
   classDef helm fill:transparent,stroke:#e8602c,stroke-width:2px,stroke-dasharray:4 4
-  class doc,b2,c2 attention
+  class spike,doc,b2,c2 attention
   class w1,w3 group
   class w2 helm
 ```
