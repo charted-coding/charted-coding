@@ -44,7 +44,7 @@ A crew is a team that shares codebase, knowledge, goals, purpose, and vision.
 
 ## Design doc
 
-A short doc (about 1,000 words) that holds the shared intent, the testing strategy and the ordered waypoints.
+A short doc that holds the shared intent.
 
 ## Deterministic oracle
 
