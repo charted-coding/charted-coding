@@ -3,7 +3,7 @@ sidebar_position: 1
 title: What is Charted Coding
 ---
 
-Charted Coding is a set of practices for software crews, designed around their scarcest resource: human attention. Charted, because the crew charts a course before sailing and corrects it along the way.
+Charted Coding is a set of practices for software crews, designed around their scarcest resource: human attention.
 
 It rests on a simple premise:
 
@@ -16,6 +16,8 @@ Agents made the first one nearly free and the second one slightly easier. The th
 Charted Coding aims for a steady development cost. It avoids mortgaging tomorrow for a quick win today, and it avoids over-engineering for a hypothetical future.
 
 In practice, the crew writes a short design doc and splits the work into waypoints that can ship to production without breaking anything, even if the feature is not finished. Each waypoint can land in small steps: scaffold the structure, write failing tests, make them pass.
+
+Hence "Charted": the crew charts a course before sailing and corrects it as the weather changes.
 
 ```mermaid
 flowchart LR
