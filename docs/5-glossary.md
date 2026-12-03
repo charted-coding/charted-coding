@@ -92,7 +92,7 @@ A part of the app isolated from the rest and thoroughly specified, that can be v
 
 ## Waypoint
 
-A thin slice of the plan that never breaks main and ships with its tests.
+A thin slice of work that can ship to production without breaking anything, even if it does not enable the feature yet.
 
 ## Wiprecation
 
