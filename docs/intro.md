@@ -19,7 +19,7 @@ In practice, the crew writes a short design doc and splits the work into waypoin
 
 ```mermaid
 flowchart LR
-  spike["🧪 Spikes<br/>👤 👤 🤖 🤖"] --> doc["📝 Design doc*<br/>👤 👤 🤖 🤖"]
+  spike["🧪 Spikes*<br/>👤 👤 🤖 🤖"] --> doc["📝 Design doc*<br/>👤 👤 🤖 🤖"]
   subgraph w1 ["Waypoint 1<br/>🤖 🤖<br/><i>Autopilot</i>"]
     direction TB
     a1[scaffold] --> a2[red] --> a3[green] --> a4[performance fix]
@@ -45,4 +45,4 @@ flowchart LR
 
 🟧 _Where human attention goes._
 
-_\* You only need design docs for changes worth charting. A small, obvious change or fix sails without one._
+_\* You only need spikes and design docs for changes worth charting.<br/>A small, obvious change or fix sails without one._
