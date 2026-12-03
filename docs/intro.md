@@ -15,7 +15,7 @@ Agents made the first one nearly free and the second one slightly easier. The th
 
 Charted Coding aims for a steady development cost. It avoids mortgaging tomorrow for a quick win today, and it avoids over-engineering for a hypothetical future.
 
-In practice, the crew writes a short design doc and splits the work into waypoints that can ship to production without breaking anything, even if the feature is not finished. Each waypoint can land in small steps: scaffold the structure, write failing tests, make them pass.
+In practice, the crew runs [spikes](./practices/spikes.md) when it does not know enough yet, then writes a short [design doc](./practices/design-doc.md) and splits the work into waypoints that can ship to production without breaking anything, even if the feature is not finished. Each waypoint can land in small steps: scaffold the structure, write failing tests, make them pass.
 
 Hence "Charted": the crew charts a course before sailing and corrects it as the weather changes.
 
@@ -41,10 +41,12 @@ flowchart LR
   classDef group fill:transparent,stroke:#888,stroke-dasharray:4 4
   classDef helm fill:transparent,stroke:#e8602c,stroke-width:2px,stroke-dasharray:4 4
   class spike,doc,b2,c2 attention
+  click spike "/docs/practices/spikes"
+  click doc "/docs/practices/design-doc"
   class w1,w3 group
   class w2 helm
 ```
 
 🟧 _Where human attention goes._
 
-_\* You only need spikes and design docs for changes worth charting.<br/>A small, obvious change or fix sails without one._
+_\* You only need [spikes](./practices/spikes.md) and [design docs](./practices/design-doc.md) for changes worth charting.<br/>A small, obvious change or fix sails without one._
