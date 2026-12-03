@@ -24,7 +24,7 @@ The test suite and other signals pushing back on the agent before the work reach
 
 ## Chart
 
-Agreeing on the course before sailing: the design doc and its review.
+Agreeing on the course before sailing: research or [spikes](/practices/spikes), the design doc, then challenging the design doc.
 
 ## Chorus programming
 
