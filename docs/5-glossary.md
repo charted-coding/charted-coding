@@ -20,7 +20,7 @@ The level of supervision set for a task, from hands on the helm (a live session 
 
 ## Backpressure
 
-The test suite pushing back on the agent before the work reaches a human.
+The test suite and other signals pushing back on the agent before the work reaches a human.
 
 ## Chart
 
