@@ -1,5 +1,4 @@
 ---
-sidebar_position: 4
 title: Fast feedback is cheap, slow feedback is a tax
 sidebar_label: Fast feedback
 ---

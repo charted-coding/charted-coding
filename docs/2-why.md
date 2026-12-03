@@ -1,5 +1,4 @@
 ---
-sidebar_position: 2
 title: Why Charted Coding
 ---
 
@@ -16,4 +15,4 @@ Crews that ignore this meet the same four pains:
 - **Drift**: the product moves away from the intent through small choices nobody consciously made, in scope or in architecture. Steering late is expensive and tends to leave leftovers from the bad paths. Tracking every detail is the opposite failure: slow and expensive.
 - **Solo-silos**: each person tunnels through their own feature with their own agents. As there is less accidental communication _(overhearing, "stupid" questions, pair programming),_ crews share less knowledge and lose alignment on the vision. Also, nobody has bandwidth left to follow what the rest of the crew is doing. Nobody is around to ask "Why are you doing that?" and hear "You're right, no need."
 
-The Charted Coding [principles](./principles/index.md) answer these pains.
+The Charted Coding [principles](/principles) answer these pains.

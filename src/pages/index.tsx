@@ -69,37 +69,37 @@ const principles: Principle[] = [
         Human attention is expensive, scarce, quick to tire, serial and unrewindable.
       </>
     ),
-    to: "/docs/principles/treasure-human-attention",
+    to: "/principles/treasure-human-attention",
   },
   {
     title: "Chart before you sail, but not too much",
     summary:
       "The crew agrees on the intent in a short design doc before any agent writes code. Then it stops charting.",
-    to: "/docs/principles/chart-before-you-sail",
+    to: "/principles/chart-before-you-sail",
   },
   {
     title: "Small, reversible steps",
     summary:
       "Each step is small enough to verify in one sitting and cheap enough to throw away. Rewinding often beats steering.",
-    to: "/docs/principles/small-reversible-steps",
+    to: "/principles/small-reversible-steps",
   },
   {
     title: "Fast feedback is cheap, slow feedback is a tax",
     summary:
       "Feedback that arrives in seconds finds us still holding the context. An hour later, it costs a context switch.",
-    to: "/docs/principles/fast-feedback",
+    to: "/principles/fast-feedback",
   },
   {
     title: "Care for your readers",
     summary:
       "Everything a human must read competes for the same attention. Keep it short, and keep the signal apart from the noise.",
-    to: "/docs/principles/care-for-your-readers",
+    to: "/principles/care-for-your-readers",
   },
   {
     title: "Sail as one crew",
     summary:
       "One goal at a time, crucial decisions discussed together, so nobody ends up alone on a knowledge island.",
-    to: "/docs/principles/sail-as-one-crew",
+    to: "/principles/sail-as-one-crew",
   },
 ];
 
@@ -124,7 +124,7 @@ function Hero() {
           <strong>Keeping it cheap to change is the real challenge.</strong>
         </p>
         <div className={styles.actions}>
-          <Link className={styles.buttonPrimary} to="/docs/intro">
+          <Link className={styles.buttonPrimary} to="/intro">
             Come aboard
           </Link>
           <a className={styles.buttonGhost} href="#principles">
@@ -236,7 +236,7 @@ function Pains() {
             </article>
           ))}
         </div>
-        <Link className={styles.textLink} to="/docs/why">
+        <Link className={styles.textLink} to="/why">
           Why Charted Coding →
         </Link>
       </div>
@@ -273,7 +273,7 @@ function Principles() {
               Each principle is put to work by a handful of practices: the design doc, spikes,
               waypoints, tests as the contract, single-intent commits and chorus programming.
             </p>
-            <Link className={styles.textLink} to="/docs/practices">
+            <Link className={styles.textLink} to="/practices">
               Explore the practices →
             </Link>
           </div>

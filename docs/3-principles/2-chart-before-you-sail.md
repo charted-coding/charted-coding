@@ -1,12 +1,11 @@
 ---
-sidebar_position: 2
 title: Chart before you sail, but not too much
 sidebar_label: Chart before you sail
 ---
 
-The crew agrees on the intent before any agent writes code. The chart is a [design doc](../practices/design-doc.md). It is short, and it is not rushed.
+The crew agrees on the intent before any agent writes code. The chart is a [design doc](/practices/design-doc). It is short, and it is not rushed.
 
-When we do not know enough to chart, we [spike](../practices/spikes.md) first: throwaway code to learn. We keep the lessons, not the code.
+When we do not know enough to chart, we [spike](/practices/spikes) first: throwaway code to learn. We keep the lessons, not the code.
 
 The chart says where we are going: the goals, the desired behavior, the testing strategy and an ordered list of waypoints. It also says where we are not going. The non-goals mark the waters we stay out of. The alternatives we considered record the routes we rejected, and why: "We are not sailing there. We tried once and got into trouble. The currents there are undocumented."
 

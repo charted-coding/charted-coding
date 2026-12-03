@@ -1,5 +1,4 @@
 ---
-sidebar_position: 1
 title: The Design Doc
 ---
 
@@ -28,4 +27,4 @@ The design doc is the only document we write for a feature. Once the feature has
 
 A very common question is: "How can we design something if we do not know exactly what we are going to do?"
 
-Agents are good at projecting what could go wrong, often better than many of us. But a projection is speculation, not science. Sometimes we need to see for ourselves: a real experiment that measures things and tells us what to use, so we do not discover it later. Hence [spikes](./spikes.md).
+Agents are good at projecting what could go wrong, often better than many of us. But a projection is speculation, not science. Sometimes we need to see for ourselves: a real experiment that measures things and tells us what to use, so we do not discover it later. Hence [spikes](/practices/spikes).

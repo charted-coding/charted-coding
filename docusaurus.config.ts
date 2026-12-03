@@ -42,6 +42,7 @@ const config: Config = {
       "classic",
       {
         docs: {
+          routeBasePath: "/",
           sidebarPath: "./sidebars.ts",
         },
         blog: false,
@@ -69,10 +70,10 @@ const config: Config = {
         srcDark: "img/logo-dark.svg",
       },
       items: [
-        { to: "/docs/intro", label: "What", position: "left" },
-        { to: "/docs/why", label: "Why", position: "left" },
-        { to: "/docs/principles", label: "Principles", position: "left" },
-        { to: "/docs/practices", label: "Practices", position: "left" },
+        { to: "/intro", label: "What", position: "left" },
+        { to: "/why", label: "Why", position: "left" },
+        { to: "/principles", label: "Principles", position: "left" },
+        { to: "/practices", label: "Practices", position: "left" },
         {
           href: "https://github.com/charted-coding/charted-coding",
           label: "GitHub",
