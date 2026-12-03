@@ -15,4 +15,4 @@ Review happens as the work lands. Reviewing what we built together takes minutes
 
 It needs live communication (an open huddle, a shared screen), fast tests and trunk-based development.
 
-It changes habits, so it is hard to introduce. It is an acquired taste: crews that try it usually end up liking it.
+It changes habits, so it is hard to introduce, but it is an acquired taste: crews that try it usually end up liking it.
