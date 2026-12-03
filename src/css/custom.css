@@ -123,3 +123,15 @@
 .docusaurus-mermaid-container :is(.node, .cluster) {
   pointer-events: none;
 }
+
+/* Glossary terms are linked everywhere, so they stay quiet: body color, dotted underline. */
+.markdown a.glossary-link {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--ifm-color-primary);
+  text-underline-offset: 0.2em;
+}
+
+.markdown a.glossary-link:hover {
+  color: var(--ifm-color-primary);
+}

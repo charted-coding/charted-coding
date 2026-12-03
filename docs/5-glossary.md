@@ -1,0 +1,95 @@
+---
+title: Glossary
+---
+
+## Accidental communication
+
+What a crew learns without asking: overhearing each other's reasoning, "stupid" questions, pair programming.
+
+## Anti-anchoring
+
+Writing the red test before seeing the agent's draft, so its solution can't anchor your design.
+
+## Autonomy dial
+
+The level of supervision set for a task, from hands on the helm (step by step) to autopilot (a full agent loop).
+
+## Backpressure
+
+The test suite pushing back on the agent before the work reaches a human.
+
+## Chart
+
+Agreeing on the course before sailing: the design doc and its review.
+
+## Chorus programming
+
+Two or three humans, each with their own agents, building one feature on one branch at the same time.
+
+## Context distance tax
+
+The cost of reloading context when switching topics. The further apart the topics, the higher the tax.
+
+## Course
+
+The intent the crew agreed on, charted in the design doc and corrected along the way.
+
+## Crew
+
+A crew is a team that shares codebase, knowledge, and course.
+
+## Design doc
+
+A short doc (about 1,000 words) that holds the shared intent, the testing strategy and the ordered waypoints.
+
+## Deterministic oracle
+
+A test: it passes or fails the same way on every run, unlike a spec read by a model.
+
+## Drift
+
+The product moving away from the intent through small choices nobody consciously made.
+
+## Green
+
+The stage where the agent makes the red tests pass, one by one or by group.
+
+## Navigate
+
+Sailing the course waypoint by waypoint: Scaffold → Red → Green.
+
+## Red
+
+The stage where tests are written from the design doc's testing strategy, and fail.
+
+## Review fatigue
+
+The threshold beyond which we stop reading and start rubber-stamping.
+
+## Scaffold
+
+The stage where the code is prepared to land the feature, with structural changes only (wiprecated stubs).
+
+## Solo-silo
+
+One person tunneling through their own feature with their own agents.
+
+## Steer
+
+Correcting the course along the way. Commits are the intent and steering history.
+
+## Stop threshold
+
+The point where an autopilot run needs so much steering that it should stop, or be reverted, instead of iterating.
+
+## Vibe island
+
+A part of the app isolated from the rest and thoroughly specified, that can be vibe coded and re-implemented at any time for a negligible cost.
+
+## Waypoint
+
+A thin slice of the plan that never breaks main and ships with its tests.
+
+## Wiprecation
+
+Marking stub code as work in progress (🚧) so unfinished code can land without noise.
