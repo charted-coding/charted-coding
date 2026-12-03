@@ -24,6 +24,11 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
 
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
+
   i18n: {
     defaultLocale: 'en',
     locales: ['en'],
@@ -77,6 +82,10 @@ const config: Config = {
     footer: {
       style: 'dark',
       copyright: `Charted Coding · Younes Jaaidi · ${new Date().getFullYear()}`,
+    },
+    mermaid: {
+      theme: {light: 'neutral', dark: 'dark'},
+      options: {flowchart: {wrappingWidth: 400}},
     },
     prism: {
       theme: prismThemes.github,

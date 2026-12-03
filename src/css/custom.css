@@ -86,3 +86,40 @@
   --ifm-h1-font-size: 3.25rem;
   line-height: 1;
 }
+
+/* Mermaid: flat cards like the newsletter form, no drop shadow. */
+.docusaurus-mermaid-container :is(.node, .cluster) :is(rect, path, polygon, circle) {
+  filter: none !important;
+}
+
+.docusaurus-mermaid-container .node.default > :is(rect, path) {
+  fill: var(--ifm-color-emphasis-100) !important;
+  stroke: var(--ifm-color-emphasis-200) !important;
+  stroke-width: 1px !important;
+}
+
+.docusaurus-mermaid-container .node > rect {
+  rx: 8px;
+  ry: 8px;
+}
+
+.docusaurus-mermaid-container .node.default .nodeLabel {
+  color: var(--ifm-font-color-base) !important;
+}
+
+.docusaurus-mermaid-container .cluster-label :is(div, span, p) {
+  text-align: center;
+}
+
+/* Light mode: emphasis-100 nearly matches the page background, so use white
+   cards with a stronger border. */
+[data-theme='light'] .docusaurus-mermaid-container .node.default > :is(rect, path) {
+  fill: #fff !important;
+  stroke: var(--ifm-color-emphasis-500) !important;
+}
+
+/* The diagram is static. Mermaid's hover tooltips call d3 transitions that the
+   bundle drops, which throws on every hover, so skip pointer events on boxes. */
+.docusaurus-mermaid-container :is(.node, .cluster) {
+  pointer-events: none;
+}
