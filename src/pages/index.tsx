@@ -156,7 +156,12 @@ function Hero() {
               strokeWidth="4"
               strokeLinecap="round"
             />
-            <path d="M126 30 L126 140 L206 140 Z" fill="#E8F1F2" stroke="#9FB6C7" strokeWidth="1" />
+            <path
+              d="M126 42 L126 140 L206 140 Q 150 100, 126 42 Z"
+              fill="#E8F1F2"
+              stroke="#9FB6C7"
+              strokeWidth="1"
+            />
             <path
               d="M115 22 C 58 38, 18 98, 30 145 Q 70 147, 110 140 Q 116 80, 115 22 Z"
               fill="#C9D9E3"
