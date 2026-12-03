@@ -40,7 +40,7 @@ The intent the crew agreed on, charted in the design doc and corrected along the
 
 ## Crew
 
-A crew is a team that shares codebase, knowledge, goals, purpose, and vision.
+A crew is a team that shares codebase, knowledge, goals, purpose, vision, snacks, and a few drinks from time to time.
 
 ## Design doc
 
