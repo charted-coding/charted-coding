@@ -4,7 +4,11 @@ title: Glossary
 
 ## Accidental communication
 
-What a crew learns without asking: overhearing each other's reasoning, "stupid" questions, pair programming.
+What a crew learns without asking:
+
+- Overhearing each other's reasoning.
+- "Stupid" questions, which often turn out to be the most interesting ones.
+- Pair programming.
 
 ## Anti-anchoring
 
