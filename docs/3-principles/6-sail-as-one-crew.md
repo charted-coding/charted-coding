@@ -2,11 +2,11 @@
 title: Sail as one crew
 ---
 
-We are not alone on the boat. The crew sails toward one goal at a time. We take different parts of it, so every discussion concerns everyone, and we learn from each other along the way.
+We are not alone on the boat. The [crew](/glossary#crew) sails toward one goal at a time. We take different parts of it, so every discussion concerns everyone, and we learn from each other along the way.
 
-So crucial decisions are discussed with the crew. Otherwise each of us ends up alone on a knowledge island, and we are back to solo-silos.
+So crucial decisions are discussed with the crew. Otherwise each of us ends up alone on a knowledge island, and we are back to [solo-silos](/glossary#solo-silo).
 
-This pays every day. We see each other's choices as they are made, and someone is around to ask "Why are you doing that?" while changing course is still cheap.
+This pays every day. We see each other's choices as they are made, and someone is around to ask "Why are you doing that?" while changing [course](/glossary#course) is still cheap.
 
 It also pays the day one of us falls overboard. The rest of the crew must still be able to sail without them. That is how the crew turns the boat around and picks them up.
 

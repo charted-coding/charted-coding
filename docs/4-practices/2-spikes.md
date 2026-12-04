@@ -2,7 +2,7 @@
 title: Spikes
 ---
 
-Sometimes we do not know enough to write a design doc. A library we'll be using is new to us, or we cannot tell which of two designs will hold.
+Sometimes we do not know enough to write a [design doc](/glossary#design-doc). A library we'll be using is new to us, or we cannot tell which of two designs will hold.
 
 So we spike first. A spike is throwaway code that answers a question.
 

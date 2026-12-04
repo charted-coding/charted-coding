@@ -4,7 +4,7 @@ title: Practices
 
 The practices put the [principles](/principles) to work.
 
-- [The Design Doc](/practices/design-doc): the short chart the crew agrees on before any agent writes code.
+- [The Design Doc](/practices/design-doc): the short [chart](/glossary#chart) the [crew](/glossary#crew) agrees on before any agent writes code.
 - [Spikes](/practices/spikes): throwaway code that answers a question before we chart.
 - [Waypoints](/practices/waypoints): changes that can ship to production without breaking anything.
 - [Tests as the Contract](/practices/tests-as-the-contract): the deterministic contract between the crew and the agents.

@@ -5,7 +5,7 @@ description: The terms used across Charted Coding, from accidental communication
 
 ## Accidental communication
 
-What a crew learns without asking:
+What a [crew](#crew) learns without asking:
 
 - Overhearing each other's reasoning.
 - "Stupid" questions, which often turn out to be the most interesting ones.
@@ -13,7 +13,7 @@ What a crew learns without asking:
 
 ## Anti-anchoring
 
-Writing the red test before seeing the agent's draft, so its solution can't anchor your design.
+Writing the [red](#red) test before seeing the agent's draft, so its solution can't anchor your design.
 
 ## Autonomy dial
 
@@ -25,7 +25,7 @@ The test suite and other signals pushing back on the agent before the work reach
 
 ## Chart
 
-Agreeing on the course before sailing: research or [spikes](/practices/spikes), the design doc, then challenging the design doc.
+Agreeing on the [course](#course) before sailing: research or [spikes](/practices/spikes), the [design doc](#design-doc), then challenging the design doc.
 
 ## Chorus programming
 
@@ -37,7 +37,7 @@ The cost of reloading context when switching topics. The further apart the topic
 
 ## Course
 
-The intent the crew agreed on, charted in the design doc and corrected along the way.
+The intent the crew agreed on, [charted](#chart) in the design doc and corrected along the way.
 
 ## Crew
 
@@ -69,7 +69,7 @@ The threshold beyond which we stop reading and start rubber-stamping.
 
 ## Scaffold
 
-The stage where the code is prepared to land the feature, with structural changes only (wiprecated stubs).
+The stage where the code is prepared to land the feature, with structural changes only ([wiprecated](#wiprecation) stubs).
 
 ## Solo-silo
 
@@ -81,7 +81,7 @@ Correcting the course along the way. Commits are a nice spot to record the inten
 
 ## Stop threshold
 
-The point where an autopilot run needs so much steering that it should stop, or be reverted, instead of iterating.
+The point where an autopilot run needs so much [steering](#steer) that it should stop, or be reverted, instead of iterating.
 
 ## Vibe island
 

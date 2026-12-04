@@ -17,6 +17,6 @@ Protect attention too much and we end up spending more of it. The trap is the mi
 
 One day they do. There is a performance issue, and the fix is a deep technical choice with a real tradeoff, such as cache invalidation. The human now has to decide about code they have never read. The attention saved over months has to be paid at once, and under pressure.
 
-It is like an autopilot that asks what to do only once the boat is in the middle of a storm. With hands on the helm more often, the crew might have seen the storm coming and steered around it.
+It is like an autopilot that asks what to do only once the boat is in the middle of a storm. With hands on the helm more often, the [crew](/glossary#crew) might have seen the storm coming and [steered](/glossary#steer) around it.
 
-Steering blind is not free in the meantime either. It becomes a stream of small corrections, a little north, then a little east. Each interruption drains attention, slows us down and can push us off course.
+Steering blind is not free in the meantime either. It becomes a stream of small corrections, a little north, then a little east. Each interruption drains attention, slows us down and can push us off [course](/glossary#course).

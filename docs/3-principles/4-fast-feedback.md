@@ -7,4 +7,4 @@ Feedback that arrives in seconds reaches us while we still hold the context in o
 
 Fast feedback is also what keeps us on one topic. This does not mean watching the agent work. Agents are too slow for that today, though faster models and lower latency will likely change it.
 
-Until then, some changes can run in parallel, but they belong to the same feature, scope or topic. The slower the feedback, the more work we parallelize, and the further apart the topics get. That is where the context-switching tax hits hard.
+Until then, some changes can run in parallel, but they belong to the same feature, scope or topic. The slower the feedback, the more work we parallelize, and the further apart the topics get. That is where the [context-switching tax](/glossary#context-switching-tax) hits hard.
