@@ -23,7 +23,7 @@ Then different agents can review the design doc. A wrong design caught at this s
 
 Caught later, it costs an interruption and a dive back into the context, and by then nobody wants to throw the code away.
 
-The design doc is the only document we write for a feature, apart from the research notes that [spikes](/practices/spikes) feed into it. Once the feature has shipped, we archive it. A decision worth remembering becomes an ADR.
+The design doc is the only document we write for a feature, apart from the research handoff documents that [spikes](/practices/spikes) feed into it. Once the feature has shipped, we archive it. A decision worth remembering becomes an ADR.
 
 A very common question is: "How can we design something if we do not know exactly what we are going to do?"
 

@@ -14,4 +14,4 @@ Review happens as the work lands. Reviewing what we built together takes minutes
 
 It needs everyone in the same room, physical or virtual: mics open, every screen a glance away. It also needs fast tests.
 
-It changes habits, so it is hard to introduce. It is an acquired taste, though: crews that try it usually end up liking it.
+It changes habits, so it is hard to introduce. Crews that try it usually end up liking it.
