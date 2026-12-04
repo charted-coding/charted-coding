@@ -7,7 +7,7 @@ The crew agrees on the intent before any agent writes code. The chart is a [desi
 
 When we do not know enough to chart, we [spike](/practices/spikes) first: throwaway code to learn. We keep the lessons, not the code.
 
-The chart says where we are going: the goals, the desired behavior, the testing strategy and an ordered list of waypoints. It also says where we are not going. The non-goals mark the waters we stay out of. The alternatives we considered record the routes we rejected, and why: "We are not sailing there. We tried once and got into trouble. The currents there are undocumented."
+The chart says where we are going: the goals, the desired behavior, the testing strategy and the waypoints. It also says where we are not going. The non-goals mark the waters we stay out of. The alternatives we considered record the routes we rejected, and why: "We are not sailing there. We tried once and got into trouble. The currents there are undocumented."
 
 The crew holds the pen. Agents can help us write, interview us and challenge us, but we decide before they propose. A draft that is already on the screen drops its anchor, and the design stops moving. That is anchoring bias.
 

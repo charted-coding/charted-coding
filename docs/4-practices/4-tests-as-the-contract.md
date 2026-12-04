@@ -13,7 +13,7 @@ The terms are written in the design doc's testing strategy, before the code exis
 
 There are other ways to check the work, and each falls short today:
 
-- **Reviewing the implementation**, ourselves or by asking an agent to check that it matches the design doc: while complementary to tests, it is non-deterministic and often more expensive. It does not persist either. We can't verify all future changes against all past design docs which we would have to maintain in parallel.
+- **Reviewing the implementation**, ourselves or by asking an agent to check that it matches the design doc: while complementary to tests, it is non-deterministic and often more expensive. It does not persist either. We can't verify all future changes against all past design docs, which we would have to maintain in parallel.
 - **Formal verification**: it is harder to achieve. The model of the implementation that gets verified is often produced in a non-deterministic way too, and it can be wrong. Its invariants, preconditions and postconditions are also harder to read.
 
 Tests are linear examples. We generally prefer reading examples to complex rules, whatever the syntax.

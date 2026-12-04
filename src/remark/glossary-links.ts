@@ -24,10 +24,10 @@ const terms: Term[] = [
   { id: "anti-anchoring", pattern: "anti-anchoring" },
   { id: "autonomy-dial", pattern: "autonomy dials?" },
   { id: "backpressure", pattern: "backpressure" },
-  /* "Charted Coding" is the name of the method, not the term. */
-  { id: "chart", pattern: "chart(?:s|ed|ing)?(?! coding)" },
+  /* "Charted Coding" and "the Charted Loop" are names, not the term. */
+  { id: "chart", pattern: "chart(?:s|ed|ing)?(?! (?:coding|loop))" },
   { id: "chorus-programming", pattern: "chorus programming" },
-  { id: "context-distance-tax", pattern: "context[- ]distance tax" },
+  { id: "context-switching-tax", pattern: "context[- ]switching tax" },
   /* "Of course" is an idiom, not the crew's course. */
   { id: "course", pattern: "(?<!\\bof )courses?" },
   { id: "crew", pattern: "crews?" },
@@ -35,7 +35,6 @@ const terms: Term[] = [
   { id: "deterministic-oracle", pattern: "deterministic oracles?" },
   { id: "drift", pattern: "drift(?:s|ed|ing)?" },
   { id: "green", pattern: "green" },
-  { id: "navigate", pattern: "navigat(?:e|es|ed|ing)" },
   { id: "red", pattern: "red" },
   { id: "review-fatigue", pattern: "review fatigue" },
   { id: "scaffold", pattern: "scaffold(?:s|ed|ing)?" },

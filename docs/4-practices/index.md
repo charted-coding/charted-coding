@@ -10,4 +10,4 @@ The practices put the [principles](/principles) to work.
 - [Tests as the Contract](/practices/tests-as-the-contract): the deterministic contract between the crew and the agents.
 - [Single-Intent Commits](/practices/single-intent-commits): one intent per commit, so every change reads in one mode.
 - [The Autonomy Dial](/practices/autonomy-dial): from hands on the helm to autopilot.
-- [Chorus Programming](/practices/chorus-programming): a few humans, each with their own agents, on one feature and one branch.
+- [Chorus Programming](/practices/chorus-programming): a few humans with a set of agents (ideally shared), on one feature and one branch.

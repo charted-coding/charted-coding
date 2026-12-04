@@ -10,7 +10,7 @@ type Pain = { title: string; description: string; icon: ReactNode };
 
 const pains: Pain[] = [
   {
-    title: "Context-distance tax",
+    title: "Context-switching tax",
     description:
       "Agents are too slow to watch, for now, so we parallelize and keep switching topics. Every switch reloads the context in our heads, and the further apart the topics, the higher the tax.",
     icon: (
@@ -271,7 +271,8 @@ function Principles() {
           <div className={styles.practicesBridge}>
             <p className={styles.sectionLead}>
               Each principle is put to work by a handful of practices: the design doc, spikes,
-              waypoints, tests as the contract, single-intent commits and chorus programming.
+              waypoints, tests as the contract, single-intent commits, the autonomy dial and chorus
+              programming.
             </p>
             <Link className={styles.textLink} to="/practices">
               Explore the practices →

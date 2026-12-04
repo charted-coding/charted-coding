@@ -4,7 +4,7 @@ title: Waypoints
 
 A waypoint is a change that can ship to production without breaking anything, even if the feature is not finished.
 
-The design doc ends with an ordered list of them. Each waypoint is:
+The design doc has a section for them. Each waypoint is:
 
 - **Thin**: small enough to verify in one sitting.
 - **Safe**: main never breaks.

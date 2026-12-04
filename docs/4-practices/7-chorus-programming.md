@@ -2,7 +2,7 @@
 title: Chorus Programming
 ---
 
-Several humans, two or three at most, with a set of shared agents, build one feature on one branch at the same time. Unlike pair or mob programming, nobody shares a keyboard. Everyone drives.
+Several humans, two or three at most, with a set of agents (ideally shared), build one feature on one branch at the same time. Unlike pair or mob programming, nobody shares a keyboard. Everyone drives.
 
 - **Shared intent**: the chorus co-writes the design doc and plans the waypoints before any agent proposes code.
 - **Small verses**: small commits that break nothing, synced continuously (`git pull --rebase; git push`), in the spirit of Kent Beck's Limbo.
@@ -14,4 +14,4 @@ Review happens as the work lands. Reviewing what we built together takes minutes
 
 It needs everyone in the same room, physical or virtual: mics open, every screen a glance away. It also needs fast tests.
 
-It changes habits, so it is hard to introduce, but it is an acquired taste: crews that try it usually end up liking it.
+It changes habits, so it is hard to introduce. It is an acquired taste, though: crews that try it usually end up liking it.

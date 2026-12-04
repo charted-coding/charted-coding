@@ -1,5 +1,6 @@
 ---
 title: Glossary
+description: The terms used across Charted Coding, from accidental communication to wiprecation.
 ---
 
 ## Accidental communication
@@ -16,7 +17,7 @@ Writing the red test before seeing the agent's draft, so its solution can't anch
 
 ## Autonomy dial
 
-The level of supervision set for a task, from hands on the helm (a live session with an agent) to autopilot (agents that kick in when something happens and get the job done on their own).
+The level of supervision set for a task, from hands on the helm (a live session with an agent) to autopilot (agents that kick in when something happens and get the job done on their own). See [The Autonomy Dial](/practices/autonomy-dial).
 
 ## Backpressure
 
@@ -28,9 +29,9 @@ Agreeing on the course before sailing: research or [spikes](/practices/spikes), 
 
 ## Chorus programming
 
-Two or three humans, each with their own agents, building one feature on one branch at the same time.
+Two or three humans, with a set of agents (ideally shared), building one feature on one branch at the same time. See [Chorus Programming](/practices/chorus-programming).
 
-## Context distance tax
+## Context-switching tax
 
 The cost of reloading context when switching topics. The further apart the topics, the higher the tax.
 
@@ -44,7 +45,7 @@ A crew is a team that shares codebase, knowledge, goals, purpose, vision, snacks
 
 ## Design doc
 
-A short doc that holds the shared intent.
+A short doc that holds the shared intent. See [The Design Doc](/practices/design-doc).
 
 ## Deterministic oracle
 
@@ -56,11 +57,7 @@ The product moving away from the intent through small choices nobody consciously
 
 ## Green
 
-The stage where the agent makes the red tests pass, one by one or by group.
-
-## Navigate
-
-Sailing the course waypoint by waypoint: Scaffold → Red → Green.
+The stage where the agent makes the red tests pass, one test at a time.
 
 ## Red
 
@@ -92,7 +89,7 @@ A part of the app isolated from the rest and thoroughly specified, that can be v
 
 ## Waypoint
 
-A thin slice of work that can ship to production without breaking anything, even if it does not change any visible behavior yet.
+A thin slice of work that can ship to production without breaking anything, even if it does not change any visible behavior yet. See [Waypoints](/practices/waypoints).
 
 ## Wiprecation
 

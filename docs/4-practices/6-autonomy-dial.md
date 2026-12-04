@@ -6,7 +6,8 @@ Supervision is not all or nothing. We dial it to the task, from hands on the hel
 
 - **It moves within a single change**: we do most of the design, share red and green with the agent, and leave the repetitive work to it.
 - **We start with hands on the helm**: nobody starts on autopilot. We let go progressively, as the setup gets fine-tuned and we are satisfied with the results.
-- **Autopilot needs a stop threshold**: even on autopilot, agents need an andon cord, something to interrupt the line and bring a human in the loop. The human reviews a waypoint, or answers a question when the agent finds a flaw in the design doc.
+- **Autopilot needs an andon cord**: even on autopilot, agents need something to interrupt the line and bring a human into the loop. The human reviews a waypoint, or answers a question when the agent finds a flaw in the design doc.
+- **Autopilot needs a stop threshold**: a run that needs too much steering stops, or gets reverted, instead of iterating.
 
 What lets us turn the dial up is the rest of the method: a clear design doc, fast tests and small waypoints.
 

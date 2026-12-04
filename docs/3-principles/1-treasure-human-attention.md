@@ -1,5 +1,6 @@
 ---
 title: Treasure human attention
+description: Agents are cheap, abundant, tireless, parallelizable and rewindable. Human attention is expensive, scarce, quick to tire, serial and unrewindable.
 ---
 
 Agents are cheap, abundant, tireless, parallelizable and rewindable.\
