@@ -59,6 +59,10 @@ The product moving away from the intent through small choices nobody consciously
 
 The stage where the agent makes the red tests pass, one test at a time.
 
+## Push back
+
+Challenging what the business requests, to keep the functional and technical surface minimal. Every feature is a loan with an upfront payment, not something we buy. See [Push Back](/practices/push-back).
+
 ## Red
 
 The stage where tests are written from the design doc's testing strategy, and fail because the behavior they test is not implemented yet.
