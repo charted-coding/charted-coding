@@ -8,7 +8,7 @@ Charted Coding is a set of practices for software engineering crews building wit
 - Keeping it working is harder.
 - Keeping it cheap to change is the real challenge.
 
-The crew writes a short design doc, splits the work into waypoints that can ship without breaking anything, and lands each one in small steps: scaffold, red, green.
+The crew challenges the scope, writes a short design doc, and splits the work into safe waypoints organized to preserve human attention.
 
 👉 **Read it at [chartedcoding.dev](https://chartedcoding.dev)**
 

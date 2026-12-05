@@ -7,4 +7,4 @@ Charted Coding has eXtreme Programming (XP) running in its blood. If you are fam
 
 It grew out of common local adaptations of XP, back in the pre-AI era.
 
-XP set out to break the wall between business and development silos. Charted Coding carries on with the same purpose, while looking for a good balance in the interactions between humans and agents, without losing the interactions between humans. It works with or without agents.
+XP set out to break the wall between business and development silos. Charted Coding carries on with the same purpose, while looking for a good balance in the interactions between humans and agents, without losing the interactions between humans. Its principles hold with or without agents; its practices adapt XP for human-and-agent crews.

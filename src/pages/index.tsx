@@ -270,9 +270,9 @@ function Principles() {
           </ol>
           <div className={styles.practicesBridge}>
             <p className={styles.sectionLead}>
-              Each principle is put to work by a handful of practices: the design doc, spikes,
-              waypoints, tests as the contract, single-intent commits, the autonomy dial and chorus
-              programming.
+              Each principle is put to work by concrete practices: the design doc, spikes,
+              waypoints, tests as the contract, single-intent commits, the autonomy dial, chorus
+              programming and push back.
             </p>
             <Link className={styles.textLink} to="/practices">
               Explore the practices →

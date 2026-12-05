@@ -4,7 +4,7 @@ title: Tests as the Contract
 
 The tests are the contract between the [crew](/glossary#crew) and the agents. As of today, they are the main deterministic contract that both humans and agents can read, understand and run. The crew states what the software must do, and the agents are free on the how. This is not contract testing between services.
 
-The terms are written in the [design doc](/glossary#design-doc)'s testing strategy, before the code exists.
+The terms are written in the [design doc](/practices/design-doc)'s testing strategy, before the code exists.
 
 - **[Backpressure](/glossary#backpressure)**: the test suite pushes back on the agent before the work reaches us. Without it, we are the feedback loop, and every bad change costs a review round and a context switch.
 - **[Deterministic oracle](/glossary#deterministic-oracle)**: a test passes or fails, the same way on every run. A spec read by a model has its gaps filled differently each time.
@@ -17,3 +17,5 @@ There are other ways to check the work, and each falls short today:
 - **Formal verification**: it is harder to achieve. The model of the implementation that gets verified is often produced in a non-deterministic way too, and it can be wrong. Its invariants, preconditions and postconditions are also harder to read.
 
 Tests are linear examples. We generally prefer reading examples to complex rules, whatever the syntax.
+
+Tests alone do not catch everything. An agent can make every behavior test pass while quietly introducing duplication, tight coupling or an awkward UI. Strict types, architectural lint rules and performance budgets add deterministic [backpressure](/glossary#backpressure) on structure. Focusing human review on the changes that matter and tidying up along the way catch [overfitting](/glossary#overfitting) and keep the codebase cheap to read and change.

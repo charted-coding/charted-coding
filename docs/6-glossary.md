@@ -11,9 +11,13 @@ What a [crew](#crew) learns without asking:
 - "Stupid" questions, which often turn out to be the most interesting ones.
 - Pair programming.
 
+## Andon cord
+
+A mechanism that lets an agent on autopilot stop the line and pull a human into the loop when it hits a waypoint review or a flaw in the [design doc](#design-doc).
+
 ## Anti-anchoring
 
-Writing the [red](#red) test before seeing the agent's draft, so its solution can't anchor your design.
+Deciding before seeing an agent's or other humans' draft: writing our design choices and [red](#red) tests first, so their proposal cannot anchor our thinking.
 
 ## Autonomy dial
 
@@ -21,11 +25,11 @@ The level of supervision set for a task, from hands on the helm (a live session 
 
 ## Backpressure
 
-The test suite and other signals pushing back on the agent before the work reaches a human.
+The test suite, type checker, linters and other deterministic checks pushing back on the agent before the work reaches a human.
 
 ## Chart
 
-Agreeing on the [course](#course) before sailing: research or [spikes](/practices/spikes), the [design doc](#design-doc), then challenging the design doc.
+Agreeing on the [course](#course) before sailing: research or [spikes](#spike), the [design doc](#design-doc), then challenging the design doc.
 
 ## Chorus programming
 
@@ -59,9 +63,13 @@ The product moving away from the intent through small choices nobody consciously
 
 The stage where the agent makes the red tests pass, one test at a time.
 
+## Overfitting
+
+When the implementation satisfies the exact examples in the tests too narrowly and fails to generalize to real-life inputs.
+
 ## Push back
 
-Challenging what the business requests, to keep the functional and technical surface minimal. Every feature is a loan with an upfront payment, not something we buy. See [Push Back](/practices/push-back).
+Challenging requests together with the business before building them, to keep the functional and technical surface minimal. Every feature is a loan with an upfront payment, not something we buy. See [Push Back](/practices/push-back).
 
 ## Red
 
@@ -75,17 +83,33 @@ The threshold beyond which we stop reading and start rubber-stamping.
 
 The stage where the code is prepared to land the feature, with structural changes only ([wiprecated](#wiprecation) stubs).
 
+## Self-healing agent
+
+An agent that catches and resolves routine interruptions, such as a broken CI check, so the rest of the [crew](#crew) stays focused.
+
+## Single-intent commit
+
+A commit that carries one intent (scaffold, tests, implementation, fix or tidying up), so it reads in one mode and is cheap to rewind. See [Single-Intent Commits](/practices/single-intent-commits).
+
 ## Solo-silo
 
 One person tunneling through their own feature with their own agents.
 
+## Spike
+
+Throwaway, timeboxed code written to answer one specific question before charting. We keep the lessons, not the code. See [Spikes](/practices/spikes).
+
 ## Steer
 
-Correcting the course along the way. Commits are a nice spot to record the intent and the steering history.
+Nudging an in-progress run back on [course](#course), or correcting the course as we learn. Updating the course at a waypoint is healthy; steering a derailed run over and over is usually worse than rewinding. Commits are a nice spot to record the intent and the steering history.
 
 ## Stop threshold
 
 The point where an autopilot run needs so much [steering](#steer) that it should stop, or be reverted, instead of iterating.
+
+## Tests as the contract
+
+Using behavior-focused tests from the [design doc](#design-doc) as the deterministic contract between the [crew](#crew) and the agents: the crew states the what, the agents are free on the how. See [Tests as the Contract](/practices/tests-as-the-contract).
 
 ## Vibe island
 

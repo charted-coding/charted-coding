@@ -11,4 +11,4 @@ The practices put the [principles](/principles) to work.
 - [Single-Intent Commits](/practices/single-intent-commits): one intent per commit, so every change reads in one mode.
 - [The Autonomy Dial](/practices/autonomy-dial): from hands on the helm to autopilot.
 - [Chorus Programming](/practices/chorus-programming): a few humans with a set of agents (ideally shared), on one feature and one branch.
-- [Push Back](/practices/push-back): challenging what the business requests, because every feature is a loan.
+- [Push Back](/practices/push-back): challenging requests before we build them, because every feature is a loan.
