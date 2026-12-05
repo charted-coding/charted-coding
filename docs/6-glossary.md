@@ -17,7 +17,7 @@ A mechanism that lets an agent on autopilot stop the line and pull a human into 
 
 ## Anti-anchoring
 
-Deciding before seeing an agent's or other humans' draft: writing our design choices and [red](#red) tests first, so their proposal cannot anchor our thinking.
+Deciding before seeing an agent's or other humans' draft: writing our design choices and testing strategy first, so their proposal cannot anchor our thinking.
 
 ## Autonomy dial
 
@@ -61,7 +61,7 @@ The product moving away from the intent through small choices nobody consciously
 
 ## Green
 
-The stage where the agent makes the red tests pass, one test at a time.
+The stage where the agent enables the [red](#red) tests and makes them pass, one test at a time.
 
 ## Overfitting
 
@@ -73,7 +73,7 @@ Challenging requests together with the business before building them, to keep th
 
 ## Red
 
-The stage where tests are written from the design doc's testing strategy, and fail because the behavior they test is not implemented yet.
+The stage where tests are generated from the [design doc](#design-doc)'s testing strategy before the implementation exists, and committed disabled so they do not break CI or main.
 
 ## Review fatigue
 

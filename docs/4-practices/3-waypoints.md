@@ -15,8 +15,8 @@ Finding the waypoints is the hard part. A list of features is not a route. What 
 Each waypoint lands in three steps:
 
 - **[Scaffold](/glossary#scaffold)**: the structure only, with no behavior. New stubs are marked as work in progress (for instance, throwing `🚧 work in progress` and marked `@deprecated` in TypeScript), so they stand out and nobody uses them by accident. We call this [wiprecation](/glossary#wiprecation).
-- **[Red](/glossary#red)**: the tests, written before the code.
-- **[Green](/glossary#green)**: just enough code to make them pass, one test at a time.
+- **[Red](/glossary#red)**: the tests, generated from the [design doc](/practices/design-doc)'s testing strategy before the implementation exists, and committed disabled so they do not break CI or main.
+- **[Green](/glossary#green)**: enabling the tests one at a time and writing just enough code to make each pass.
 
 Once the tests are green, we refactor what needs cleanup in its own commit before moving on. Passing tests keep the software working; refactoring keeps it cheap to change.
 

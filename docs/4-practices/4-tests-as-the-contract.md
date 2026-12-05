@@ -4,12 +4,12 @@ title: Tests as the Contract
 
 The tests are the contract between the [crew](/glossary#crew) and the agents. As of today, they are the main deterministic contract that both humans and agents can read, understand and run. The crew states what the software must do, and the agents are free on the how. This is not contract testing between services.
 
-The terms are written in the [design doc](/practices/design-doc)'s testing strategy, before the code exists.
+The terms are written in the [design doc](/practices/design-doc)'s testing strategy, before the code exists. The [red](/glossary#red) tests are generated from it, committed disabled, and enabled one at a time in [green](/glossary#green).
 
 - **[Backpressure](/glossary#backpressure)**: the test suite pushes back on the agent before the work reaches us. Without it, we are the feedback loop, and every bad change costs a review round and a context switch.
 - **[Deterministic oracle](/glossary#deterministic-oracle)**: a test passes or fails, the same way on every run. A spec read by a model has its gaps filled differently each time.
 - **Cheaper to review**: a well-written test has a cyclomatic complexity of 1. Behavior-focused tests are reviewable at a glance, unlike 900 lines of diff.
-- **[Anti-anchoring](/glossary#anti-anchoring)**: writing the [red](/glossary#red) test first fixes the intent before we see the agent's draft, so its solution cannot anchor our design.
+- **[Anti-anchoring](/glossary#anti-anchoring)**: writing the testing strategy and generating the [red](/glossary#red) tests before the implementation fixes the intent before we see the agent's draft, so its solution cannot anchor our design.
 
 There are other ways to check the work, and each falls short today:
 
