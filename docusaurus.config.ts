@@ -28,6 +28,20 @@ const config: Config = {
   },
   themes: ["@docusaurus/theme-mermaid"],
 
+  plugins: [
+    [
+      // GitHub Pages can't do server-side redirects, so these are generated
+      // as meta-refresh pages for old URLs already crawled by search engines.
+      "@docusaurus/plugin-client-redirects",
+      {
+        redirects: [
+          { from: "/intro", to: "/what-is-charted-coding" },
+          { from: "/why", to: "/why-charted-coding" },
+        ],
+      },
+    ],
+  ],
+
   i18n: {
     defaultLocale: "en",
     locales: ["en"],
@@ -70,8 +84,8 @@ const config: Config = {
         srcDark: "img/logo-dark.svg",
       },
       items: [
-        { to: "/intro", label: "What", position: "left" },
-        { to: "/why", label: "Why", position: "left" },
+        { to: "/what-is-charted-coding", label: "What", position: "left" },
+        { to: "/why-charted-coding", label: "Why", position: "left" },
         { to: "/principles", label: "Principles", position: "left" },
         { to: "/practices", label: "Practices", position: "left" },
         { to: "/glossary", label: "Glossary", position: "left" },

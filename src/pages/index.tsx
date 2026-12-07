@@ -124,7 +124,7 @@ function Hero() {
           <strong>Keeping it cheap to change is the real challenge.</strong>
         </p>
         <div className={styles.actions}>
-          <Link className={styles.buttonPrimary} to="/intro">
+          <Link className={styles.buttonPrimary} to="/what-is-charted-coding">
             Come aboard
           </Link>
           <a className={styles.buttonGhost} href="#principles">
@@ -236,7 +236,7 @@ function Pains() {
             </article>
           ))}
         </div>
-        <Link className={styles.textLink} to="/why">
+        <Link className={styles.textLink} to="/why-charted-coding">
           Why Charted Coding →
         </Link>
       </div>

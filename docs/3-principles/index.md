@@ -2,7 +2,7 @@
 title: Principles
 ---
 
-Charted Coding answers the four [pains](/why) with six principles.
+Charted Coding answers the four [pains](/why-charted-coding) with six principles.
 
 | Pain                                                     | Principles that answer it                                                                                                                                                                     |
 | -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
