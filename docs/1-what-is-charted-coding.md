@@ -36,7 +36,7 @@ flowchart LR
   doc --> w1 & w2
   w1 & w2 --> w3
 
-  classDef attention stroke:#e8602c,stroke-width:4px,color:#fff
+  classDef attention stroke:#e8602c,stroke-width:4px
   classDef group fill:transparent,stroke:#888,stroke-dasharray:4 4
   classDef helm fill:transparent,stroke:#e8602c,stroke-width:2px,stroke-dasharray:4 4
   class spike,doc,b2,c2 attention

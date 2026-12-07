@@ -103,7 +103,7 @@
   ry: 8px;
 }
 
-.docusaurus-mermaid-container .node.default .nodeLabel {
+.docusaurus-mermaid-container .node .nodeLabel {
   color: var(--ifm-font-color-base) !important;
 }
 
