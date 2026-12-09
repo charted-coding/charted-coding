@@ -1,5 +1,6 @@
 ---
 title: The Design Doc
+image: /img/social/practices/design-doc.png
 ---
 
 The design doc is not a spec. It records the decisions the [crew](/glossary#crew) agrees on, and it does not try to settle every detail. The crew writes it before any agent writes code, whether for a new feature, a migration or a complex structural change.

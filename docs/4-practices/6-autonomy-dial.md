@@ -1,5 +1,6 @@
 ---
 title: The Autonomy Dial
+image: /img/social/practices/autonomy-dial.png
 ---
 
 Supervision is not all or nothing. We dial it to the task, from hands on the helm (a live session with a coding agent) to autopilot.

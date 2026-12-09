@@ -1,5 +1,6 @@
 ---
 title: Spikes
+image: /img/social/practices/spikes.png
 ---
 
 Sometimes we do not know enough to write a [design doc](/practices/design-doc). A library we'll be using is new to us, or we cannot tell which of two designs will hold.

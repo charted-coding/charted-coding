@@ -1,6 +1,7 @@
 ---
 title: Glossary
 description: The terms used across Charted Coding, from accidental communication to wiprecation.
+image: /img/social/glossary.png
 ---
 
 ## Accidental communication

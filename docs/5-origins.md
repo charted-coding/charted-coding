@@ -1,6 +1,7 @@
 ---
 title: Origins
 description: Charted Coding has eXtreme Programming running in its blood.
+image: /img/social/origins.png
 ---
 
 Charted Coding has eXtreme Programming (XP) running in its blood. If you are familiar with XP, you will meet the same values and some common principles and practices.

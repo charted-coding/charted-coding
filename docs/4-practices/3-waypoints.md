@@ -1,5 +1,6 @@
 ---
 title: Waypoints
+image: /img/social/practices/waypoints.png
 ---
 
 A waypoint is a change that can ship to production without breaking anything, even if the feature, structural change or migration is not finished.

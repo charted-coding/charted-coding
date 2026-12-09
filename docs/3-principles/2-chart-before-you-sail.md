@@ -1,6 +1,7 @@
 ---
 title: Chart before you sail, but not too much
 sidebar_label: Chart before you sail
+image: /img/social/principles/chart-before-you-sail.png
 ---
 
 The [crew](/glossary#crew) agrees on the intent in a [design doc](/practices/design-doc) before any agent writes code. It is short, and it is not rushed.

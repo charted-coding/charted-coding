@@ -1,5 +1,6 @@
 ---
 title: Sail as one crew
+image: /img/social/principles/sail-as-one-crew.png
 ---
 
 We are not alone on the boat. The [crew](/glossary#crew) sails toward one goal at a time. We take different parts of it, so every discussion concerns everyone, and we learn from each other along the way.

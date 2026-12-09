@@ -1,5 +1,6 @@
 ---
 title: Principles
+image: /img/social/principles.png
 ---
 
 Charted Coding answers the four [pains](/why-charted-coding) with six principles.

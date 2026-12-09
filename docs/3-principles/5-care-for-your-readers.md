@@ -1,5 +1,6 @@
 ---
 title: Care for your readers
+image: /img/social/principles/care-for-your-readers.png
 ---
 
 Everything a human must read competes for the same attention, so we keep it short and structured. A [design doc](/practices/design-doc) can be read in a few minutes. A commit carries one intent. We prefer three bullet points with one sentence each to one long sentence. Long prose is a smell, just like code with high cyclomatic complexity.

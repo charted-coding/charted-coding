@@ -1,5 +1,6 @@
 ---
 title: Tests as the Contract
+image: /img/social/practices/tests-as-the-contract.png
 ---
 
 The tests are the contract between the [crew](/glossary#crew) and the agents. As of today, they are the main deterministic contract that both humans and agents can read, understand and run. The crew states what the software must do, and the agents are free on the how. This is not contract testing between services.

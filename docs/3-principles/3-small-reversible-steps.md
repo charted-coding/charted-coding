@@ -1,5 +1,6 @@
 ---
 title: Small, reversible steps
+image: /img/social/principles/small-reversible-steps.png
 ---
 
 Each step is small enough to verify in one sitting and cheap enough to throw away. When a step goes wrong, we usually rewind it instead of repairing a mostly-right result, and we lose minutes, not days.

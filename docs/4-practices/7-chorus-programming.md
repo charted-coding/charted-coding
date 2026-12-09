@@ -1,5 +1,6 @@
 ---
 title: Chorus Programming
+image: /img/social/practices/chorus-programming.png
 ---
 
 Several humans, two or three at most, with a set of agents (ideally shared), build one feature on one branch at the same time. Unlike pair or mob programming, nobody shares a keyboard. Everyone drives.

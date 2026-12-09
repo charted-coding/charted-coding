@@ -1,5 +1,6 @@
 ---
 title: Single-Intent Commits
+image: /img/social/practices/single-intent-commits.png
 ---
 
 A commit carries one intent: [scaffold](/glossary#scaffold) something, add tests, make some tests pass, fix something, tidy up.

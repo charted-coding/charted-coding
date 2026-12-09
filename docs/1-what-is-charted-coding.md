@@ -1,5 +1,6 @@
 ---
 title: What is Charted Coding
+image: /img/social/what-is-charted-coding.png
 ---
 
 Charted Coding is a set of practices for software engineering [crews](/glossary#crew), designed around their scarcest resource: **human attention**.

@@ -1,5 +1,6 @@
 ---
 title: Push Back
+image: /img/social/practices/push-back.png
 ---
 
 We challenge requests before we build them, together with the business, not across a wall.

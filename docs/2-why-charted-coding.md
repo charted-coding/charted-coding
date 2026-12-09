@@ -1,5 +1,6 @@
 ---
 title: Why Charted Coding
+image: /img/social/why-charted-coding.png
 ---
 
 Human attention is the scarcest and most fragile resource a [crew](/glossary#crew) has. When it runs out, nobody notices the software [drifting](/glossary#drift) off [course](/glossary#course), and the cost of change climbs. So the way a crew works has to be designed around it.

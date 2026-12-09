@@ -1,5 +1,6 @@
 ---
 title: Practices
+image: /img/social/practices.png
 ---
 
 The practices put the [principles](/principles) to work.
